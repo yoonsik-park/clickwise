@@ -1,0 +1,12 @@
+# Text feedback on Blocked and Disabled, up to three rounds (Fig. 4, Supp. D.1, E.2 (a)).
+name: feedback
+first_click: failed_click
+states: [blocked, disabled]
+rounds: 3
+marker: false
+methods:
+  - vanilla-grounding
+  - grounding-with-conditions
+  - reason-then-ground
+  - ground-then-reground
+  - ground-then-judge

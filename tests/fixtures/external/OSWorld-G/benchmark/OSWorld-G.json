@@ -1,0 +1,5 @@
+[
+ {"id": "abc-1", "image_path": "abc.png", "image_size": [1, 1], "instruction": "Click the red layer.", "box_type": "refusal", "box_coordinates": [0, 0, 0, 0], "GUI_types": ["Label"]},
+ {"id": "abc-2", "image_path": "abc.png", "image_size": [1, 1], "instruction": "Open the Help menu.", "box_type": "bbox", "box_coordinates": [0, 0, 1, 1], "GUI_types": ["Menu"]},
+ {"id": "def-1", "image_path": "def.png", "image_size": [1, 1], "instruction": "Send the window backward.", "box_type": "refusal", "box_coordinates": [0, 0, 0, 0], "GUI_types": ["Window"]}
+]

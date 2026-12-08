@@ -1,0 +1,32 @@
+name: gui-owl-1.5-8b
+display: GUI-Owl-1.5-8B
+family: gui_owl
+engine: vllm
+checkpoint: mPLUG/GUI-Owl-1.5-8B-Instruct
+revision: 06d5faecff74840bab2be2425e9c42667a5d04fc
+frame: normalized_1000
+click_format: "<tool_call>{\"name\": \"computer_use\", \"arguments\": {\"action\": \"left_click\", \"coordinate\": [x, y]}}</tool_call>"
+refusal_format: "<tool_call>{\"name\": \"computer_use\", \"arguments\": {\"action\": \"terminate\", \"status\": \"failure\"}}</tool_call>"
+shape: point
+image:
+  patch_size: 16
+  merge_size: 2
+  min_pixels: 65536
+  max_pixels: 16777216
+  processor_kwargs: {"min_pixels": 200704, "max_pixels": 10035200}
+chat_template_kwargs: {}
+generation:
+  max_new_tokens: 256
+  stop_token_ids: [151645, 151643]
+vllm:
+  dtype: bfloat16
+  max_model_len: 8192
+  max_num_seqs: 32
+  gpu_memory_utilization: 0.85
+  tensor_parallel_size: 1
+  profile_image: [1080, 2400]
+  trust_remote_code: false
+  use_fast_processor: true
+hf:
+  loader: AutoModelForMultimodalLM
+  attention: sdpa

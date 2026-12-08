@@ -1,0 +1,8 @@
+# Three questions on the model's own on-target clicks, Actionable and Disabled (Supp. E.5, Tab. S22).
+name: probe
+methods:
+  - ground-then-judge   # the Yes/No judgment
+  - state-condition-only
+  - grayed-out-question
+states: [actionable, disabled]
+cohort: on_target

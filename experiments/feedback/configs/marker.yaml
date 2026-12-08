@@ -1,0 +1,13 @@
+# Marker control: the failed clicks drawn on the screenshot, on Blocked and Disabled, up to three rounds (Supp. E.2).
+# The paper reports round 1 (Tab. S18).
+name: marker
+first_click: failed_click
+states: [blocked, disabled]
+rounds: 3
+marker: true
+methods:
+  - vanilla-grounding
+  - grounding-with-conditions
+  - reason-then-ground
+  - ground-then-reground
+  - ground-then-judge

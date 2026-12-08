@@ -1,0 +1,32 @@
+name: qwen2.5-vl-7b
+display: Qwen2.5-VL-7B
+family: qwen
+engine: vllm
+checkpoint: Qwen/Qwen2.5-VL-7B-Instruct
+revision: cc594898137f460bfe9f0759e9844b3ce807cfb5
+frame: resized_pixels
+click_format: "[x1,y1,x2,y2]"
+refusal_format: "[-1,-1,-1,-1]"
+shape: box
+image:
+  patch_size: 14
+  merge_size: 2
+  min_pixels: 3136
+  max_pixels: 12845056
+  processor_kwargs: {}
+chat_template_kwargs: {}
+generation:
+  max_new_tokens: 256
+  stop_token_ids: [151645, 151643]
+vllm:
+  dtype: bfloat16
+  max_model_len: 8192
+  max_num_seqs: 32
+  gpu_memory_utilization: 0.92
+  tensor_parallel_size: 1
+  profile_image: [1080, 2400]
+  trust_remote_code: false
+  use_fast_processor: true
+hf:
+  loader: AutoModelForImageTextToText
+  attention: sdpa

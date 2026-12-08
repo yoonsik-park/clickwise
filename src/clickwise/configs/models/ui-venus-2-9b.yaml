@@ -1,0 +1,33 @@
+name: ui-venus-2-9b
+display: UI-Venus-2-9B
+family: qwen
+engine: vllm
+checkpoint: inclusionAI/UI-Venus-2-9B
+revision: 90d6dfe13ece735f82793635b69bcc10c710e2ab
+frame: normalized_1000
+click_format: "[x,y]"
+refusal_format: "[-1,-1]"
+shape: point
+prose_locations: false
+image:
+  patch_size: 16
+  merge_size: 2
+  min_pixels: 65536
+  max_pixels: 16777216
+  processor_kwargs: {"min_pixels": 3136, "max_pixels": 12845056}
+chat_template_kwargs: {"enable_thinking": false}
+generation:
+  max_new_tokens: 256
+  stop_token_ids: [248044, 248046]
+vllm:
+  dtype: bfloat16
+  max_model_len: 8192
+  max_num_seqs: 32
+  gpu_memory_utilization: 0.92
+  tensor_parallel_size: 1
+  profile_image: [1080, 2400]
+  trust_remote_code: true
+  use_fast_processor: true
+hf:
+  loader: AutoModelForMultimodalLM
+  attention: sdpa

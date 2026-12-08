@@ -1,0 +1,36 @@
+name: internvl3.5-8b
+display: InternVL3.5-8B
+family: internvl
+engine: vllm
+checkpoint: OpenGVLab/InternVL3_5-8B
+revision: 9bb6a56ad9cc69db95e2d4eeb15a52bbcac4ef79
+frame: normalized_1000
+click_format: "[[x1, y1, x2, y2]]"
+refusal_format: "[[-1, -1, -1, -1]]"
+shape: box
+image:
+  processor_kwargs: {}
+chat_template_kwargs: {}
+generation:
+  max_new_tokens: 256
+  stop_token_ids: [151645]
+vllm:
+  dtype: bfloat16
+  max_model_len: 8192
+  max_num_seqs: 32
+  gpu_memory_utilization: 0.92
+  tensor_parallel_size: 1
+  profile_image: [1080, 2400]
+  trust_remote_code: false
+  use_fast_processor: true
+  # Prompts are rendered and token-checked with the processor of the transformers-format checkpoint.
+  processor_checkpoint: OpenGVLab/InternVL3_5-8B-HF
+  processor_revision: 741a7d03020411e666c6109218ab71e08151ef86
+  weights_trust_remote_code: true
+  image_placeholder: ["<IMG_CONTEXT>", "<image>"]
+hf:
+  loader: AutoModelForImageTextToText
+  attention: sdpa
+  # The transformers engine loads the transformers-format checkpoint (the same weights).
+  checkpoint: OpenGVLab/InternVL3_5-8B-HF
+  revision: 741a7d03020411e666c6109218ab71e08151ef86

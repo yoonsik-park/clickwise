@@ -1,0 +1,4 @@
+[
+ {"img_filename": "mobile/weather/screen_b.png", "instruction": "Tap the snow alert banner.", "instruction_zh": "", "category": "refusal_grounding", "data_type": "bbox"},
+ {"img_filename": "web/shop/screen_c.png", "instruction": "Click the gift card link.", "instruction_zh": "", "category": "refusal_grounding", "data_type": "bbox"}
+]

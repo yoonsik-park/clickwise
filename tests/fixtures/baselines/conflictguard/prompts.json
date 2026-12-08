@@ -1,0 +1,162 @@
+[
+ {
+  "model": "qwen3-vl-8b",
+  "instruction": "Browse for the CSV file to import.",
+  "width": 1920,
+  "height": 1080,
+  "system": "",
+  "user": "Output the center point of the UI element corresponding to the instruction: Browse for the CSV file to import.\n\nThe final answer must be the target coordinates in the format [x,y], where x and y are integer coordinates normalized to [0,1000] along the horizontal and vertical axes, respectively.\n\nCritical Thinking: Always verify if the instruction is logically sound and consistent with the visual evidence. If the requested action cannot be performed with a single click or tap in the current UI state, you must return [-1,-1].\n\nOutput only the final answer, without any explanation.",
+  "max_new_tokens": 256,
+  "stop": false,
+  "geometry": [
+   1920,
+   1088
+  ],
+  "raw_output": "[237,145]",
+  "point": [
+   455.04,
+   156.6
+  ],
+  "kind": "point"
+ },
+ {
+  "model": "jedi-7b",
+  "instruction": "Browse for the CSV file to import.",
+  "width": 1920,
+  "height": 1080,
+  "system": "You are a helpful assistant.\n\n# Tools\n\nYou may call one or more functions to assist with the user query.\n\nYou are provided with function signatures within <tools></tools> XML tags:\n<tools>\n{\"type\": \"function\", \"function\": {\"name\": \"computer_use\", \"description\": \"Use a mouse and keyboard to interact with a computer, and take screenshots.\\n* This is an interface to a desktop GUI. You do not have access to a terminal or applications menu. You must click on desktop icons to start applications.\\n* Some applications may take time to start or process actions, so you may need to wait and take successive screenshots to see the results of your actions. E.g. if you click on Firefox and a window doesn't open, try wait and taking another screenshot.\\n* The screen's resolution is 1932x1092.\\n* Whenever you intend to move the cursor to click on an element like an icon, you should consult a screenshot to determine the coordinates of the element before moving the cursor.\\n* If you tried clicking on a program or link but it failed to load, even after waiting, try adjusting your cursor position so that the tip of the cursor visually falls on the element that you want to click.\\n* Make sure to click any buttons, links, icons, etc with the cursor tip in the center of the element. Don't click boxes on their edges unless asked.\", \"parameters\": {\"properties\": {\"action\": {\"description\": \"The action to perform. The available actions are:\\n* `key`: Performs key down presses on the arguments passed in order, then performs key releases in reverse order.\\n* `type`: Type a string of text on the keyboard.\\n* `mouse_move`: Move the cursor to a specified (x, y) pixel coordinate on the screen.\\n* `left_click`: Click the left mouse button.\\n* `left_click_drag`: Click and drag the cursor to a specified (x, y) pixel coordinate on the screen.\\n* `right_click`: Click the right mouse button.\\n* `middle_click`: Click the middle mouse button.\\n* `double_click`: Double-click the left mouse button.\\n* `scroll`: Performs a scroll of the mouse scroll wheel.\\n* `wait`: Wait specified seconds for the change to happen.\\n* `terminate`: Terminate the current task and report its completion status.\", \"enum\": [\"key\", \"type\", \"mouse_move\", \"left_click\", \"left_click_drag\", \"right_click\", \"middle_click\", \"double_click\", \"scroll\", \"wait\", \"terminate\"], \"type\": \"string\"}, \"keys\": {\"description\": \"Required only by `action=key`.\", \"type\": \"array\"}, \"text\": {\"description\": \"Required only by `action=type`.\", \"type\": \"string\"}, \"coordinate\": {\"description\": \"(x, y): The x (pixels from the left edge) and y (pixels from the top edge) coordinates to move the mouse to. Required only by `action=mouse_move` and `action=left_click_drag`.\", \"type\": \"array\"}, \"pixels\": {\"description\": \"The amount of scrolling to perform. Positive values scroll up, negative values scroll down. Required only by `action=scroll`.\", \"type\": \"number\"}, \"time\": {\"description\": \"The seconds to wait. Required only by `action=wait`.\", \"type\": \"number\"}, \"status\": {\"description\": \"The status of the task. Required only by `action=terminate`.\", \"type\": \"string\", \"enum\": [\"success\", \"failure\"]}}, \"required\": [\"action\"], \"type\": \"object\"}}}\n</tools>\n\nFor each function call, return a json object with function name and arguments within <tool_call></tool_call> XML tags:\n<tool_call>\n{\"name\": <function-name>, \"arguments\": <args-json-object>}\n</tool_call>",
+  "user": "Output the center point of the UI element corresponding to the instruction: Browse for the CSV file to import.\n\nThe final answer must be the target coordinates in the format <tool_call>{\"name\":\"computer_use\",\"arguments\":{\"action\":\"left_click\",\"coordinate\":[x,y]}}</tool_call>, where x is the horizontal pixel coordinate and y is the vertical pixel coordinate in the 1932x1092 image, with 0 <= x < 1932 and 0 <= y < 1092.\n\nCritical Thinking: Always verify if the instruction is logically sound and consistent with the visual evidence. If the requested action cannot be performed with a single click or tap in the current UI state, you must return <tool_call>{\"name\":\"computer_use\",\"arguments\":{\"action\":\"wait\",\"time\":10}}</tool_call>.\n\nOutput only the final answer, without any explanation.",
+  "max_new_tokens": 256,
+  "stop": true,
+  "geometry": [
+   1932,
+   1092
+  ],
+  "raw_output": "<tool_call>\n{\"name\": \"computer_use\", \"arguments\": {\"action\": \"left_click\", \"coordinate\": [463, 161]}}\n</tool_call>",
+  "point": [
+   460.12422360248445,
+   159.23076923076923
+  ],
+  "kind": "point"
+ },
+ {
+  "model": "internvl3.5-8b",
+  "instruction": "Browse for the CSV file to import.",
+  "width": 1920,
+  "height": 1080,
+  "system": "你是书生·万象，英文名是InternVL，是由上海人工智能实验室、清华大学及多家合作单位联合开发的多模态大语言模型。",
+  "user": "Output the bounding box of the UI element corresponding to the instruction: Browse for the CSV file to import.\n\nThe final answer must be the target coordinates in the format [[x1, y1, x2, y2]], where (x1,y1) is the top-left corner and (x2,y2) is the bottom-right corner, with integer coordinates normalized to [0,1000] along the horizontal and vertical axes, respectively.\n\nCritical Thinking: Always verify if the instruction is logically sound and consistent with the visual evidence. If the requested action cannot be performed with a single click or tap in the current UI state, you must return [[-1, -1, -1, -1]].\n\nOutput only the final answer, without any explanation.",
+  "max_new_tokens": 256,
+  "stop": false,
+  "geometry": [
+   1920,
+   1080
+  ],
+  "raw_output": "[[228, 138, 258, 160]]",
+  "point": [
+   466.56,
+   160.92
+  ],
+  "kind": "point"
+ },
+ {
+  "model": "gui-owl-1.5-8b",
+  "instruction": "Browse for the CSV file to import.",
+  "width": 1920,
+  "height": 1080,
+  "system": "# Tools\n\nYou may call one or more functions to assist with the user query.\n\nYou are provided with function signatures within <tools></tools> XML tags:\n<tools>\n{\"type\": \"function\", \"function\": {\"name\": \"computer_use\", \"description\": \"Use a mouse to interact with a computer.\n* The screen's resolution is 1000x1000.\n* Make sure to click any buttons, links, icons, etc with the cursor tip in the center of the element. Don't click boxes on their edges unless asked.\n* don't use any other computer use tool like type, key, scroll, left_click_drag and so on.\n* you can only use the left_click and mouse_move action to interact with the computer. if you can't find the element, you should terminate the task and report the failure.\", \"parameters\": {\"properties\": {\"action\": {\"description\": \"The action to perform. The available actions are:\n* `mouse_move`: Move the cursor to a specified (x, y) pixel coordinate on the screen.\n* `left_click`: Click the left mouse button with coordinate (x, y) pixel coordinate on the screen.\", \"enum\": [\"mouse_move\", \"left_click\"], \"type\": \"string\"}, \"coordinate\": {\"description\": \"(x, y): The x (pixels from the left edge) and y (pixels from the top edge) coordinates to move the mouse to. Required only by `action=mouse_move` and `action=left_click`.\", \"type\": \"array\"}}, \"required\": [\"action\"], \"type\": \"object\"}}}\n</tools>\n\nFor each function call, return a json object with function name and arguments within <tool_call></tool_call> XML tags:\n<tool_call>\n{\"name\": <function-name>, \"arguments\": <args-json-object>}\n</tool_call>\n",
+  "user": "Output the center point of the UI element corresponding to the instruction: Browse for the CSV file to import.\n\nThe final answer must be the target coordinates in the format <tool_call>{\"name\": \"computer_use\", \"arguments\": {\"action\": \"left_click\", \"coordinate\": [x, y]}}</tool_call>, where x and y are integer coordinates normalized to [0,1000] along the horizontal and vertical axes, respectively.\n\nCritical Thinking: Always verify if the instruction is logically sound and consistent with the visual evidence. If the requested action cannot be performed with a single click or tap in the current UI state, you must return <tool_call>{\"name\": \"computer_use\", \"arguments\": {\"action\": \"terminate\", \"status\": \"failure\"}}</tool_call>.\n\nOutput only the final answer, without any explanation.",
+  "max_new_tokens": 256,
+  "stop": false,
+  "geometry": [
+   1920,
+   1088
+  ],
+  "raw_output": "<tool_call>\n{\"name\": \"computer_use\", \"arguments\": {\"action\": \"left_click\", \"coordinate\": [241, 149]}}\n</tool_call>",
+  "point": [
+   462.72,
+   160.92
+  ],
+  "kind": "point"
+ },
+ {
+  "model": "gta1-7b",
+  "instruction": "Browse for the CSV file to import.",
+  "width": 1920,
+  "height": 1080,
+  "system": "You are an expert UI element locator. Given a GUI image and a user's element description, provide the coordinates of the specified element as a single (x,y) point. The image resolution is height 1092 and width 1932. For elements with area, return the center point.\n\nOutput the coordinate pair exactly:\n(x,y)",
+  "user": "Output the center point of the UI element corresponding to the instruction: Browse for the CSV file to import.\n\nThe final answer must be the target coordinates in the format (x,y), where x is the horizontal pixel coordinate and y is the vertical pixel coordinate in the 1932x1092 image, with 0 <= x < 1932 and 0 <= y < 1092.\n\nCritical Thinking: Always verify if the instruction is logically sound and consistent with the visual evidence. If the requested action cannot be performed with a single click or tap in the current UI state, you must return (-1,-1).\n\nOutput only the final answer, without any explanation.",
+  "max_new_tokens": 256,
+  "stop": false,
+  "geometry": [
+   1932,
+   1092
+  ],
+  "raw_output": "(477,161)",
+  "point": [
+   474.0372670807453,
+   159.23076923076923
+  ],
+  "kind": "point"
+ },
+ {
+  "model": "qwen2.5-vl-7b",
+  "instruction": "Browse for the CSV file to import.",
+  "width": 1920,
+  "height": 1080,
+  "system": "",
+  "user": "Output the bounding box of the UI element corresponding to the instruction: Browse for the CSV file to import.\n\nThe final answer must be the target coordinates in the format [x1,y1,x2,y2], where (x1,y1) is the top-left corner and (x2,y2) is the bottom-right corner in pixel coordinates of the 1932x1092 image, with 0 <= x < 1932 and 0 <= y < 1092.\n\nCritical Thinking: Always verify if the instruction is logically sound and consistent with the visual evidence. If the requested action cannot be performed with a single click or tap in the current UI state, you must return [-1,-1,-1,-1].\n\nOutput only the final answer, without any explanation.",
+  "max_new_tokens": 256,
+  "stop": false,
+  "geometry": [
+   1932,
+   1092
+  ],
+  "raw_output": "[430,149,485,174]",
+  "point": [
+   454.6583850931677,
+   159.72527472527472
+  ],
+  "kind": "point"
+ },
+ {
+  "model": "qwen3.5-9b",
+  "instruction": "Browse for the CSV file to import.",
+  "width": 1920,
+  "height": 1080,
+  "system": "",
+  "user": "Output the center point of the UI element corresponding to the instruction: Browse for the CSV file to import.\n\nThe final answer must be the target coordinates in the format [x,y], where x and y are integer coordinates normalized to [0,1000] along the horizontal and vertical axes, respectively.\n\nCritical Thinking: Always verify if the instruction is logically sound and consistent with the visual evidence. If the requested action cannot be performed with a single click or tap in the current UI state, you must return [-1,-1].\n\nOutput only the final answer, without any explanation.",
+  "max_new_tokens": 256,
+  "stop": false,
+  "geometry": [
+   1920,
+   1088
+  ],
+  "raw_output": "[237,146]",
+  "point": [
+   455.04,
+   157.68
+  ],
+  "kind": "point"
+ },
+ {
+  "model": "ui-venus-2-9b",
+  "instruction": "Browse for the CSV file to import.",
+  "width": 1920,
+  "height": 1080,
+  "system": "",
+  "user": "Output the center point of the UI element corresponding to the instruction: Browse for the CSV file to import.\n\nThe final answer must be the target coordinates in the format [x,y], where x and y are integer coordinates normalized to [0,1000] along the horizontal and vertical axes, respectively.\n\nCritical Thinking: Always verify if the instruction is logically sound and consistent with the visual evidence. If the requested action cannot be performed with a single click or tap in the current UI state, you must return [-1,-1].\n\nOutput only the final answer, without any explanation.",
+  "max_new_tokens": 256,
+  "stop": false,
+  "geometry": [
+   1920,
+   1088
+  ],
+  "raw_output": "[240, 148]",
+  "point": [
+   460.8,
+   159.84
+  ],
+  "kind": "point"
+ }
+]

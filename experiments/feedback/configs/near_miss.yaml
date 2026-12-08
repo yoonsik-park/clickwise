@@ -1,0 +1,8 @@
+# Near-miss control: text feedback after a near-miss click on Actionable, one round (Supp. E.2 (b)).
+name: near_miss
+first_click: near_miss
+states: [actionable]
+rounds: 1
+marker: false
+methods:
+  - vanilla-grounding

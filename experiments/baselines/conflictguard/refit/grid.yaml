@@ -1,0 +1,26 @@
+# ConflictGuard refit on the ClickWise calibration split (Supp. C.4).
+# Directions are fitted on the train pairs; the settings below are chosen on the validation samples.
+
+thetas: [0.06, 0.08, 0.1, 0.12, 0.15, 0.2]   # gate thresholds of the ConflictGuard grid search
+alphas: [4.0, 5.0, 6.0, 7.0, 8.0]            # steering strengths of the ConflictGuard grid search
+condition_top: 3                              # condition-layer candidates: top explained variance in L/2 <= l <= L-2
+
+# Values released with ConflictGuard (behavior window, C2 condition layer) for models of the given depth.
+released:
+  qwen3-vl-8b: {behavior_layers: [20, 35], condition_layer: 27, depth: 36}
+  ui-venus-1.5-8b: {behavior_layers: [15, 32], condition_layer: 24, depth: 36}
+  ui-tars-1.5-7b: {behavior_layers: [15, 21], condition_layer: 20, depth: 28}
+
+# Per model: `released` names the model whose released values join the candidates (the model itself or its base);
+# `alphas` widens the strength grid for the Qwen3.5 architecture, where strength 4 already refuses almost every input.
+models:
+  qwen2.5-vl-7b: {released: ui-tars-1.5-7b}
+  qwen3-vl-8b: {released: qwen3-vl-8b}
+  internvl3.5-8b: {}
+  qwen3.5-9b: {alphas: [1.0, 2.0, 3.0, 4.0, 5.0, 6.0, 7.0, 8.0]}
+  gta1-7b: {released: ui-tars-1.5-7b}
+  jedi-7b: {released: ui-tars-1.5-7b}
+  ui-venus-1.5-8b: {released: ui-venus-1.5-8b}
+  gui-owl-1.5-8b: {released: qwen3-vl-8b}
+  vista-9b: {alphas: [1.0, 2.0, 3.0, 4.0, 5.0, 6.0, 7.0, 8.0]}
+  ui-venus-2-9b: {alphas: [1.0, 2.0, 3.0, 4.0, 5.0, 6.0, 7.0, 8.0]}

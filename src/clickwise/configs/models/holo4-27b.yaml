@@ -1,0 +1,32 @@
+name: holo4-27b
+display: Holo4-27B
+family: qwen
+engine: vllm
+checkpoint: Hcompany/Holo4-27B
+revision: 4de03cfeee1d930b616bfd4817570293f29ad8b9
+frame: normalized_1000
+click_format: "{\"x\":x,\"y\":y}"
+refusal_format: "{\"x\":-1,\"y\":-1}"
+shape: point
+image:
+  patch_size: 16
+  merge_size: 2
+  min_pixels: 65536
+  max_pixels: 16777216
+  processor_kwargs: {}
+chat_template_kwargs: {"enable_thinking": false}
+generation:
+  max_new_tokens: 256
+  stop_token_ids: [248046, 248044]
+vllm:
+  dtype: bfloat16
+  max_model_len: 8192
+  max_num_seqs: 32
+  gpu_memory_utilization: 0.88
+  tensor_parallel_size: 4
+  profile_image: [1080, 2400]
+  trust_remote_code: false
+  use_fast_processor: true
+hf:
+  loader: AutoModelForMultimodalLM
+  attention: sdpa

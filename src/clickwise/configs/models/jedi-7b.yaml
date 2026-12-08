@@ -1,0 +1,33 @@
+name: jedi-7b
+display: Jedi-7B
+family: jedi
+engine: vllm
+checkpoint: xlangai/Jedi-7B-1080p
+revision: 7ccf6e40ff79d4b9121c69269fb7f199ff57fb52
+frame: resized_pixels
+click_format: "<tool_call>{\"name\":\"computer_use\",\"arguments\":{\"action\":\"left_click\",\"coordinate\":[x,y]}}</tool_call>"
+refusal_format: "<tool_call>{\"name\":\"computer_use\",\"arguments\":{\"action\":\"wait\",\"time\":10}}</tool_call>"
+shape: point
+prose_locations: false
+image:
+  patch_size: 14
+  merge_size: 2
+  min_pixels: 3136
+  max_pixels: 12845056
+  processor_kwargs: {"max_pixels": 2116800}
+chat_template_kwargs: {}
+generation:
+  max_new_tokens: 256
+  stop_token_ids: [151645, 151643]
+vllm:
+  dtype: bfloat16
+  max_model_len: 8192
+  max_num_seqs: 32
+  gpu_memory_utilization: 0.92
+  tensor_parallel_size: 1
+  profile_image: [1080, 2400]
+  trust_remote_code: true
+  use_fast_processor: false
+hf:
+  loader: AutoModelForImageTextToText
+  attention: sdpa

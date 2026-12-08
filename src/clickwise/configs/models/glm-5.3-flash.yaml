@@ -1,0 +1,16 @@
+name: glm-5.3-flash
+display: GLM-5.3-Flash
+family: api
+engine: api
+frame: original_pixels
+click_format: "[x,y]"
+refusal_format: "[-1,-1]"
+shape: point
+api:
+  provider: openrouter
+  model_id: z-ai/glm-5.3-flash
+  max_tokens: 16000
+  effort: low
+  provider_routing: {"only": ["z-ai"], "allow_fallbacks": false, "require_parameters": true, "quantizations": ["fp8"]}
+  image_limit: {"long_edge": 6000, "pixels": 36000000, "bytes": 5000000}
+  timeout_seconds: 600

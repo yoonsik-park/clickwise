@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use ClickWise, please cite the paper."
+title: "ClickWise: From Target Presence to Actionability in GUI Grounding"
+type: software
+version: 1.0.0
+license: Apache-2.0
+authors:
+  - family-names: "Park"
+    given-names: "Yoonsik"
+  - family-names: "Jang"
+    given-names: "Doohyuk"
+  - family-names: "Ryu"
+    given-names: "Hyun"
+  - family-names: "Yang"
+    given-names: "Eunho"
+  - family-names: "Park"
+    given-names: "Joonhyung"
+repository-code: "https://github.com/yoonsik-park/clickwise"
+url: "https://yoonsik-park.github.io/clickwise"
+preferred-citation:
+  type: article
+  title: "ClickWise: From Target Presence to Actionability in GUI Grounding"
+  authors:
+    - family-names: "Park"
+      given-names: "Yoonsik"
+    - family-names: "Jang"
+      given-names: "Doohyuk"
+    - family-names: "Ryu"
+      given-names: "Hyun"
+    - family-names: "Yang"
+      given-names: "Eunho"
+    - family-names: "Park"
+      given-names: "Joonhyung"
+  journal: "arXiv preprint arXiv:2612.11116"
+  year: 2026
+  url: "https://arxiv.org/abs/2612.11116"

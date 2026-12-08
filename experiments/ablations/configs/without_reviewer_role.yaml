@@ -1,0 +1,4 @@
+# Ground-then-Judge whose review call keeps the model's grounding system prompt (Supp. D.2, Fig. 5).
+name: without_reviewer_role
+methods: [ground-then-judge-without-reviewer-role]
+states: [actionable, missing, blocked, disabled]

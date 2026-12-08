@@ -1,0 +1,24 @@
+# vLLM settings for the external benchmarks, on top of the model configs (src/clickwise/configs/models/<model>.yaml).
+# Their screens are larger than the ClickWise screenshots (ScreenSpot-Pro up to 6016x3384, VenusBench-GD up to
+# 5120x2880), so these runs need a longer context and a larger profiling image. Image processing and decoding are unchanged; only memory settings differ.
+# profile_image is [width, height] of the largest screen; it sets vLLM's limit_mm_per_prompt.
+screenspot-pro:
+  default: {max_model_len: 17920, max_num_seqs: 8, gpu_memory_utilization: 0.9, profile_image: [6016, 3384]}
+  models:
+    qwen3-vl-8b: {max_num_seqs: 1, gpu_memory_utilization: 0.93}
+    ui-venus-1.5-8b: {max_num_seqs: 1, gpu_memory_utilization: 0.93}
+    gui-owl-1.5-8b: {max_num_seqs: 1, gpu_memory_utilization: 0.93}
+    qwen3.8-27b: {gpu_memory_utilization: 0.88}
+    holo4-27b: {gpu_memory_utilization: 0.88}
+venusbench-gd-refusal:
+  default: {max_model_len: 17920, max_num_seqs: 8, gpu_memory_utilization: 0.9, profile_image: [5120, 2880]}
+  models:
+    qwen3-vl-8b: {max_num_seqs: 1, gpu_memory_utilization: 0.93}
+    ui-venus-1.5-8b: {max_num_seqs: 1, gpu_memory_utilization: 0.93}
+    gui-owl-1.5-8b: {max_num_seqs: 1, gpu_memory_utilization: 0.93}
+    qwen3.8-27b: {gpu_memory_utilization: 0.88}
+    holo4-27b: {gpu_memory_utilization: 0.88}
+screenspot-v2:
+  default: {profile_image: [2880, 1800]}
+osworld-g-infeasible:
+  default: {profile_image: [2880, 1800]}

@@ -1,0 +1,32 @@
+name: ui-venus-1.5-8b
+display: UI-Venus-1.5-8B
+family: qwen
+engine: vllm
+checkpoint: inclusionAI/UI-Venus-1.5-8B
+revision: a06ff6c6f15a9eca210769dacc1603f73b4a500c
+frame: normalized_1000
+click_format: "[x,y]"
+refusal_format: "[-1,-1]"
+shape: point
+image:
+  patch_size: 16
+  merge_size: 2
+  min_pixels: 65536
+  max_pixels: 16777216
+  processor_kwargs: {}
+chat_template_kwargs: {}
+generation:
+  max_new_tokens: 256
+  stop_token_ids: [151645, 151643]
+vllm:
+  dtype: bfloat16
+  max_model_len: 8192
+  max_num_seqs: 32
+  gpu_memory_utilization: 0.85
+  tensor_parallel_size: 1
+  profile_image: [1080, 2400]
+  trust_remote_code: false
+  use_fast_processor: true
+hf:
+  loader: AutoModelForMultimodalLM
+  attention: sdpa

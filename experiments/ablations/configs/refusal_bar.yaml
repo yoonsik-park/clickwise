@@ -1,0 +1,5 @@
+# Refusal bar: refuse by clicking a NOT POSSIBLE bar below the screenshot (Supp. E.1).
+name: refusal_bar
+methods: [vanilla-grounding-with-refusal-bar]
+states: [actionable, missing, blocked, disabled]
+canvas: refusal_bar

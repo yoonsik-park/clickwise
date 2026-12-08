@@ -1,0 +1,17 @@
+name: gpt-6.1-sol
+display: GPT-6.1 Sol
+family: api
+engine: api
+frame: original_pixels
+click_format: "[x,y]"
+refusal_format: "[-1,-1]"
+shape: point
+api:
+  provider: openai
+  model_id: gpt-6.1-sol
+  max_tokens: 16000
+  effort: low
+  service_tier: flex
+  image_detail: original
+  image_limit: {"long_edge": 6000, "pixels": 10240000}
+  timeout_seconds: 900

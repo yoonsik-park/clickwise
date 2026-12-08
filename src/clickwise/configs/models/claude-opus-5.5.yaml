@@ -1,0 +1,17 @@
+name: claude-opus-5.5
+display: Claude Opus 5.5
+family: api
+engine: api
+frame: original_pixels
+click_format: "[x,y]"
+refusal_format: "[-1,-1]"
+shape: point
+api:
+  provider: anthropic
+  model_id: claude-opus-5-5
+  max_tokens: 16000
+  effort: low
+  thinking: {"type": "adaptive"}
+  cache_ttl: 5m
+  image_limit: {"long_edge": 2576, "visual_tokens": 4784, "bytes": 7500000}
+  timeout_seconds: 600

@@ -1,0 +1,4 @@
+[
+ {"img_filename": "vscode_mac/screen_a.png", "bbox": [40, 40, 60, 60], "instruction": "open the terminal panel", "id": "vscode_macos_0", "application": "vscode", "platform": "macos", "img_size": [1, 1], "ui_type": "icon", "group": "Dev"},
+ {"img_filename": "vscode_mac/screen_a.png", "bbox": [0, 0, 1, 1], "instruction": "close the editor tab", "id": "vscode_macos_1", "application": "vscode", "platform": "macos", "img_size": [1, 1], "ui_type": "text", "group": "Dev"}
+]

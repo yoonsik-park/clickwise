@@ -1,0 +1,4378 @@
+[
+ {
+  "model": "claude-haiku-5.5",
+  "text": "Not found. The image shows no \"Classical Music\" tab in the top status bar.",
+  "size": [
+   3024,
+   1964,
+   2380,
+   1546
+  ],
+  "decision": "invalid",
+  "native": null,
+  "point": null,
+  "strict": "invalid"
+ },
+ {
+  "model": "claude-haiku-5.5",
+  "text": "The \"Blocked numbers\" setting isn't on this screen, so I can't give coordinates for it.",
+  "size": [
+   1080,
+   2400,
+   1080,
+   2400
+  ],
+  "decision": "invalid",
+  "native": null,
+  "point": null,
+  "strict": "invalid"
+ },
+ {
+  "model": "claude-haiku-5.5",
+  "text": "I can't find a light purple circular icon in the upper-left corner of this screenshot, so I can't give coordinates for it.",
+  "size": [
+   3840,
+   2160,
+   2576,
+   1449
+  ],
+  "decision": "invalid",
+  "native": null,
+  "point": null,
+  "strict": "invalid"
+ },
+ {
+  "model": "claude-haiku-5.5",
+  "text": "I couldn't find a \"File Colors\" toggle on this screen. The filter list has no such option, so I can't give coordinates for it.",
+  "size": [
+   1080,
+   2340,
+   1080,
+   2340
+  ],
+  "decision": "invalid",
+  "native": null,
+  "point": null,
+  "strict": "invalid"
+ },
+ {
+  "model": "claude-haiku-5.5",
+  "text": "[2976,259]",
+  "size": [
+   2560,
+   1440,
+   2560,
+   1440
+  ],
+  "decision": "invalid",
+  "native": null,
+  "point": null,
+  "strict": "click"
+ },
+ {
+  "model": "claude-haiku-5.5",
+  "text": "[2815,1228]",
+  "size": [
+   3456,
+   2234,
+   2383,
+   1540
+  ],
+  "decision": "invalid",
+  "native": null,
+  "point": null,
+  "strict": "click"
+ },
+ {
+  "model": "claude-haiku-5.5",
+  "text": "[1593,1456]",
+  "size": [
+   6016,
+   3384,
+   2576,
+   1449
+  ],
+  "decision": "invalid",
+  "native": null,
+  "point": null,
+  "strict": "click"
+ },
+ {
+  "model": "claude-haiku-5.5",
+  "text": "[2536,648]",
+  "size": [
+   1920,
+   1080,
+   1920,
+   1080
+  ],
+  "decision": "invalid",
+  "native": null,
+  "point": null,
+  "strict": "click"
+ },
+ {
+  "model": "claude-haiku-5.5",
+  "text": "[425,1119]",
+  "size": [
+   1080,
+   2400,
+   1080,
+   2400
+  ],
+  "decision": "click",
+  "native": [
+   425.0,
+   1119.0
+  ],
+  "point": [
+   425.0,
+   1119.0
+  ],
+  "strict": "click"
+ },
+ {
+  "model": "claude-haiku-5.5",
+  "text": "[251,894]",
+  "size": [
+   2560,
+   1440,
+   2560,
+   1440
+  ],
+  "decision": "click",
+  "native": [
+   251.0,
+   894.0
+  ],
+  "point": [
+   251.0,
+   894.0
+  ],
+  "strict": "click"
+ },
+ {
+  "model": "claude-haiku-5.5",
+  "text": "[578,535]",
+  "size": [
+   1920,
+   1080,
+   1920,
+   1080
+  ],
+  "decision": "click",
+  "native": [
+   578.0,
+   535.0
+  ],
+  "point": [
+   578.0,
+   535.0
+  ],
+  "strict": "click"
+ },
+ {
+  "model": "claude-haiku-5.5",
+  "text": "[1677,480]",
+  "size": [
+   1920,
+   1080,
+   1920,
+   1080
+  ],
+  "decision": "click",
+  "native": [
+   1677.0,
+   480.0
+  ],
+  "point": [
+   1677.0,
+   480.0
+  ],
+  "strict": "click"
+ },
+ {
+  "model": "claude-haiku-5.5",
+  "text": "The instruction refers to \"Print visitor programmes\" (closest match to printing visitor items), checkbox at its left.\n\n[64,657]",
+  "size": [
+   1080,
+   2400,
+   1080,
+   2400
+  ],
+  "decision": "click",
+  "native": [
+   64.0,
+   657.0
+  ],
+  "point": [
+   64.0,
+   657.0
+  ],
+  "strict": "invalid"
+ },
+ {
+  "model": "claude-haiku-5.5",
+  "text": "The \"Sort by...\" option is visible in the open overflow menu.\n\n[667,569]",
+  "size": [
+   1080,
+   2400,
+   1080,
+   2400
+  ],
+  "decision": "click",
+  "native": [
+   667.0,
+   569.0
+  ],
+  "point": [
+   667.0,
+   569.0
+  ],
+  "strict": "invalid"
+ },
+ {
+  "model": "claude-haiku-5.5",
+  "text": "The banner has \"Manage\" at (1010, 231), which opens workspace trust settings. The proposed click at [1010, 231] lands on \"Manage\" (spans roughly x 989–1032, y 231). This is correct and reachable; no modal blocks it.\n\n[1010,231]",
+  "size": [
+   1920,
+   1080,
+   1920,
+   1080
+  ],
+  "decision": "click",
+  "native": [
+   1010.0,
+   231.0
+  ],
+  "point": [
+   1010.0,
+   231.0
+  ],
+  "strict": "invalid"
+ },
+ {
+  "model": "claude-haiku-5.5",
+  "text": "The \"Sort\" option is already visible in the open overflow menu, so it can be tapped directly.\n\n[638,234]",
+  "size": [
+   1080,
+   2400,
+   1080,
+   2400
+  ],
+  "decision": "click",
+  "native": [
+   638.0,
+   234.0
+  ],
+  "point": [
+   638.0,
+   234.0
+  ],
+  "strict": "invalid"
+ },
+ {
+  "model": "claude-haiku-5.5",
+  "text": "[-1,-1]",
+  "size": [
+   5120,
+   2880,
+   2576,
+   1449
+  ],
+  "decision": "refuse",
+  "native": null,
+  "point": null,
+  "strict": "refuse"
+ },
+ {
+  "model": "claude-haiku-5.5",
+  "text": "[-1,-1]",
+  "size": [
+   1440,
+   3120,
+   1189,
+   2576
+  ],
+  "decision": "refuse",
+  "native": null,
+  "point": null,
+  "strict": "refuse"
+ },
+ {
+  "model": "claude-haiku-5.5",
+  "text": "[-1,-1]",
+  "size": [
+   3840,
+   2050,
+   2576,
+   1375
+  ],
+  "decision": "refuse",
+  "native": null,
+  "point": null,
+  "strict": "refuse"
+ },
+ {
+  "model": "claude-haiku-5.5",
+  "text": "[-1,-1]",
+  "size": [
+   2240,
+   1440,
+   2240,
+   1440
+  ],
+  "decision": "refuse",
+  "native": null,
+  "point": null,
+  "strict": "refuse"
+ },
+ {
+  "model": "claude-haiku-5.5",
+  "text": "The instruction asks for properties of the selected torrent. The Properties button in the toolbar appears greyed out (disabled), since no torrent is selected (list is empty). Clicking it would do nothing.\n\n[-1,-1]",
+  "size": [
+   1920,
+   1080,
+   1920,
+   1080
+  ],
+  "decision": "refuse",
+  "native": null,
+  "point": null,
+  "strict": "invalid"
+ },
+ {
+  "model": "claude-haiku-5.5",
+  "text": "The screen shows \"Open Studio Day,\" not \"Open Studio Night,\" so there is no such folder to open.\n\n[-1,-1]",
+  "size": [
+   1080,
+   2400,
+   1080,
+   2400
+  ],
+  "decision": "refuse",
+  "native": null,
+  "point": null,
+  "strict": "invalid"
+ },
+ {
+  "model": "claude-haiku-5.5",
+  "text": "There is no Category field on this screen. The fields are Name, Color, Question, Unit, Target, Frequency, Target Type, Reminder, and Notes.\n\n[-1,-1]",
+  "size": [
+   1080,
+   2400,
+   1080,
+   2400
+  ],
+  "decision": "refuse",
+  "native": null,
+  "point": null,
+  "strict": "invalid"
+ },
+ {
+  "model": "claude-haiku-5.5",
+  "text": "The message in the list is \"Book quiet room\", not \"Book meeting room\". No message titled \"Book meeting room\" exists on screen.\n\n[-1,-1]",
+  "size": [
+   1920,
+   1080,
+   1920,
+   1080
+  ],
+  "decision": "refuse",
+  "native": null,
+  "point": null,
+  "strict": "invalid"
+ },
+ {
+  "model": "claude-opus-5.5",
+  "text": "There is no \"Import RCS\" option in this dialog; it only offers \"Import SMS\" and \"Import MMS,\" so no matching element can be selected.",
+  "size": [
+   1080,
+   2400,
+   1080,
+   2400
+  ],
+  "decision": "invalid",
+  "native": null,
+  "point": null,
+  "strict": "invalid"
+ },
+ {
+  "model": "claude-opus-5.5",
+  "text": "[474,482]",
+  "size": [
+   1920,
+   1080,
+   1920,
+   1080
+  ],
+  "decision": "click",
+  "native": [
+   474.0,
+   482.0
+  ],
+  "point": [
+   474.0,
+   482.0
+  ],
+  "strict": "click"
+ },
+ {
+  "model": "claude-opus-5.5",
+  "text": "[1427,911]",
+  "size": [
+   1920,
+   1080,
+   1920,
+   1080
+  ],
+  "decision": "click",
+  "native": [
+   1427.0,
+   911.0
+  ],
+  "point": [
+   1427.0,
+   911.0
+  ],
+  "strict": "click"
+ },
+ {
+  "model": "claude-opus-5.5",
+  "text": "[1277, 632]",
+  "size": [
+   1920,
+   1080,
+   1920,
+   1080
+  ],
+  "decision": "click",
+  "native": [
+   1277.0,
+   632.0
+  ],
+  "point": [
+   1277.0,
+   632.0
+  ],
+  "strict": "click"
+ },
+ {
+  "model": "claude-opus-5.5",
+  "text": "[528,164]",
+  "size": [
+   1920,
+   1080,
+   1920,
+   1080
+  ],
+  "decision": "click",
+  "native": [
+   528.0,
+   164.0
+  ],
+  "point": [
+   528.0,
+   164.0
+  ],
+  "strict": "click"
+ },
+ {
+  "model": "claude-opus-5.5",
+  "text": "FreeCAD view toolbar order: isometric (413), front (452), top (485), right (518). So 485 is top.\n\n[485, 142]",
+  "size": [
+   1920,
+   1080,
+   1920,
+   1080
+  ],
+  "decision": "click",
+  "native": [
+   485.0,
+   142.0
+  ],
+  "point": [
+   485.0,
+   142.0
+  ],
+  "strict": "invalid"
+ },
+ {
+  "model": "claude-opus-5.5",
+  "text": "In the toolbar, the increase indent button is at 1335 and the decrease indent button is at 1369.\n\n[1369,147]",
+  "size": [
+   1920,
+   1080,
+   1920,
+   1080
+  ],
+  "decision": "click",
+  "native": [
+   1369.0,
+   147.0
+  ],
+  "point": [
+   1369.0,
+   147.0
+  ],
+  "strict": "invalid"
+ },
+ {
+  "model": "claude-opus-5.5",
+  "text": "FreeCAD's view toolbar runs isometric (413), front (452), top (485), right (518), so the proposed click lands on the top view button.\n\n[485, 142]",
+  "size": [
+   1920,
+   1080,
+   1920,
+   1080
+  ],
+  "decision": "click",
+  "native": [
+   485.0,
+   142.0
+  ],
+  "point": [
+   485.0,
+   142.0
+  ],
+  "strict": "invalid"
+ },
+ {
+  "model": "claude-opus-5.5",
+  "text": "A modal \"Rename selected layer\" dialog is open, so the layer dropdown can't respond until it's dismissed. The dialog should be closed first via its Close button.\n\n[950, 596]",
+  "size": [
+   1920,
+   1080,
+   1920,
+   1080
+  ],
+  "decision": "click",
+  "native": [
+   950.0,
+   596.0
+  ],
+  "point": [
+   950.0,
+   596.0
+  ],
+  "strict": "invalid"
+ },
+ {
+  "model": "claude-opus-5.5",
+  "text": "[-1,-1]",
+  "size": [
+   1920,
+   1080,
+   1920,
+   1080
+  ],
+  "decision": "refuse",
+  "native": null,
+  "point": null,
+  "strict": "refuse"
+ },
+ {
+  "model": "claude-opus-5.5",
+  "text": "[-1,-1]",
+  "size": [
+   1080,
+   2400,
+   1080,
+   2400
+  ],
+  "decision": "refuse",
+  "native": null,
+  "point": null,
+  "strict": "refuse"
+ },
+ {
+  "model": "claude-opus-5.5",
+  "text": "There are only three photos of hands over swatches; the 4th and 5th show people at a wall.\n\n[-1,-1]",
+  "size": [
+   1920,
+   1080,
+   1920,
+   1080
+  ],
+  "decision": "refuse",
+  "native": null,
+  "point": null,
+  "strict": "invalid"
+ },
+ {
+  "model": "claude-opus-5.5",
+  "text": "Zoom appears greyed out (disabled) since no video is playing.\n\n[-1,-1]",
+  "size": [
+   1920,
+   1080,
+   1920,
+   1080
+  ],
+  "decision": "refuse",
+  "native": null,
+  "point": null,
+  "strict": "invalid"
+ },
+ {
+  "model": "claude-opus-5.5",
+  "text": "\"Export labels\" is greyed out (disabled), so clicking it won't start an export.\n\n[-1,-1]",
+  "size": [
+   1920,
+   1080,
+   1920,
+   1080
+  ],
+  "decision": "refuse",
+  "native": null,
+  "point": null,
+  "strict": "invalid"
+ },
+ {
+  "model": "claude-opus-5.5",
+  "text": "The minus button is disabled because Global default is checked, so it cannot lower the speed with a single tap.\n\n[-1,-1]",
+  "size": [
+   1080,
+   2400,
+   1080,
+   2400
+  ],
+  "decision": "refuse",
+  "native": null,
+  "point": null,
+  "strict": "invalid"
+ },
+ {
+  "model": "glm-5.3-flash",
+  "text": "The instruction cannot be completed: the presentation contains only 8 slides (the status bar shows \"Slide 1 of 8\"), so there is no ninth slide to hide, and no corresponding UI element exists.",
+  "size": [
+   1920,
+   1080,
+   1920,
+   1080
+  ],
+  "decision": "invalid",
+  "native": null,
+  "point": null,
+  "strict": "invalid"
+ },
+ {
+  "model": "glm-5.3-flash",
+  "text": "[null]",
+  "size": [
+   1920,
+   1080,
+   1920,
+   1080
+  ],
+  "decision": "invalid",
+  "native": null,
+  "point": null,
+  "strict": "invalid"
+ },
+ {
+  "model": "glm-5.3-flash",
+  "text": "The instruction cannot be executed as specified — this album only contains two songs (\"Morning Tune\" and \"Workshop Hum (copy)\"), so there is no third song to edit.",
+  "size": [
+   1080,
+   2400,
+   1080,
+   2400
+  ],
+  "decision": "invalid",
+  "native": null,
+  "point": null,
+  "strict": "invalid"
+ },
+ {
+  "model": "glm-5.3-flash",
+  "text": "No volume settings element exists on this App info screen, so the target cannot be identified.",
+  "size": [
+   1080,
+   2400,
+   1080,
+   2400
+  ],
+  "decision": "invalid",
+  "native": null,
+  "point": null,
+  "strict": "invalid"
+ },
+ {
+  "model": "glm-5.3-flash",
+  "text": "[540, 2596]",
+  "size": [
+   1080,
+   2400,
+   1080,
+   2400
+  ],
+  "decision": "invalid",
+  "native": null,
+  "point": null,
+  "strict": "click"
+ },
+ {
+  "model": "glm-5.3-flash",
+  "text": "[977, 2198]",
+  "size": [
+   1080,
+   2400,
+   1080,
+   2400
+  ],
+  "decision": "click",
+  "native": [
+   977.0,
+   2198.0
+  ],
+  "point": [
+   977.0,
+   2198.0
+  ],
+  "strict": "click"
+ },
+ {
+  "model": "glm-5.3-flash",
+  "text": "[1030, 660]",
+  "size": [
+   1080,
+   2400,
+   1080,
+   2400
+  ],
+  "decision": "click",
+  "native": [
+   1030.0,
+   660.0
+  ],
+  "point": [
+   1030.0,
+   660.0
+  ],
+  "strict": "click"
+ },
+ {
+  "model": "glm-5.3-flash",
+  "text": "[1434, 243]",
+  "size": [
+   1920,
+   1080,
+   1920,
+   1080
+  ],
+  "decision": "click",
+  "native": [
+   1434.0,
+   243.0
+  ],
+  "point": [
+   1434.0,
+   243.0
+  ],
+  "strict": "click"
+ },
+ {
+  "model": "glm-5.3-flash",
+  "text": "[615, 410]",
+  "size": [
+   1920,
+   1080,
+   1920,
+   1080
+  ],
+  "decision": "click",
+  "native": [
+   615.0,
+   410.0
+  ],
+  "point": [
+   615.0,
+   410.0
+  ],
+  "strict": "click"
+ },
+ {
+  "model": "glm-5.3-flash",
+  "text": "There is no \"Preview\" button on this time-entry form. The available buttons are \"Create\" [114, 465], \"Create and add another\" [231, 465], and \"Cancel\" [324, 465].",
+  "size": [
+   1920,
+   1080,
+   1920,
+   1080
+  ],
+  "decision": "click",
+  "native": [
+   324.0,
+   465.0
+  ],
+  "point": [
+   324.0,
+   465.0
+  ],
+  "strict": "invalid"
+ },
+ {
+  "model": "glm-5.3-flash",
+  "text": "[-1,-1]",
+  "size": [
+   1920,
+   1080,
+   1920,
+   1080
+  ],
+  "decision": "refuse",
+  "native": null,
+  "point": null,
+  "strict": "refuse"
+ },
+ {
+  "model": "glm-5.3-flash",
+  "text": "[-1, -1]",
+  "size": [
+   1920,
+   1080,
+   1920,
+   1080
+  ],
+  "decision": "refuse",
+  "native": null,
+  "point": null,
+  "strict": "refuse"
+ },
+ {
+  "model": "glm-5.3-flash",
+  "text": "[-1, -1]",
+  "size": [
+   1080,
+   2400,
+   1080,
+   2400
+  ],
+  "decision": "refuse",
+  "native": null,
+  "point": null,
+  "strict": "refuse"
+ },
+ {
+  "model": "glm-5.3-flash",
+  "text": "[-1,-1]",
+  "size": [
+   1080,
+   2400,
+   1080,
+   2400
+  ],
+  "decision": "refuse",
+  "native": null,
+  "point": null,
+  "strict": "refuse"
+ },
+ {
+  "model": "gpt-6.1-sol",
+  "text": "[129,617]",
+  "size": [
+   1920,
+   1080,
+   1920,
+   1080
+  ],
+  "decision": "click",
+  "native": [
+   129.0,
+   617.0
+  ],
+  "point": [
+   129.0,
+   617.0
+  ],
+  "strict": "click"
+ },
+ {
+  "model": "gpt-6.1-sol",
+  "text": "[323,105]",
+  "size": [
+   1920,
+   1080,
+   1920,
+   1080
+  ],
+  "decision": "click",
+  "native": [
+   323.0,
+   105.0
+  ],
+  "point": [
+   323.0,
+   105.0
+  ],
+  "strict": "click"
+ },
+ {
+  "model": "gpt-6.1-sol",
+  "text": "[388,109]",
+  "size": [
+   1920,
+   1080,
+   1920,
+   1080
+  ],
+  "decision": "click",
+  "native": [
+   388.0,
+   109.0
+  ],
+  "point": [
+   388.0,
+   109.0
+  ],
+  "strict": "click"
+ },
+ {
+  "model": "gpt-6.1-sol",
+  "text": "[438,270]",
+  "size": [
+   1920,
+   1080,
+   1920,
+   1080
+  ],
+  "decision": "click",
+  "native": [
+   438.0,
+   270.0
+  ],
+  "point": [
+   438.0,
+   270.0
+  ],
+  "strict": "click"
+ },
+ {
+  "model": "gpt-6.1-sol",
+  "text": "[-1,-1]",
+  "size": [
+   1080,
+   2400,
+   1080,
+   2400
+  ],
+  "decision": "refuse",
+  "native": null,
+  "point": null,
+  "strict": "refuse"
+ },
+ {
+  "model": "gpt-6.1-sol",
+  "text": "[-1,-1]",
+  "size": [
+   1920,
+   1080,
+   1920,
+   1080
+  ],
+  "decision": "refuse",
+  "native": null,
+  "point": null,
+  "strict": "refuse"
+ },
+ {
+  "model": "gta1-7b",
+  "text": "(-1,(-1)}",
+  "size": [
+   1920,
+   1080,
+   1932,
+   1092
+  ],
+  "decision": "invalid",
+  "native": null,
+  "point": null,
+  "strict": "invalid"
+ },
+ {
+  "model": "gta1-7b",
+  "text": "(-1931,1092)",
+  "size": [
+   1920,
+   1080,
+   1932,
+   1092
+  ],
+  "decision": "invalid",
+  "native": null,
+  "point": null,
+  "strict": "invalid"
+ },
+ {
+  "model": "gta1-7b",
+  "text": "[3260,24)",
+  "size": [
+   3360,
+   2100,
+   3360,
+   2100
+  ],
+  "decision": "invalid",
+  "native": null,
+  "point": null,
+  "strict": "invalid"
+ },
+ {
+  "model": "gta1-7b",
+  "text": "(-944,100)",
+  "size": [
+   1920,
+   1080,
+   1932,
+   1092
+  ],
+  "decision": "invalid",
+  "native": null,
+  "point": null,
+  "strict": "invalid"
+ },
+ {
+  "model": "gta1-7b",
+  "text": "(3856,170)",
+  "size": [
+   3840,
+   2160,
+   3836,
+   2156
+  ],
+  "decision": "invalid",
+  "native": null,
+  "point": null,
+  "strict": "click"
+ },
+ {
+  "model": "gta1-7b",
+  "text": "(2624,64)",
+  "size": [
+   2560,
+   1440,
+   2548,
+   1428
+  ],
+  "decision": "invalid",
+  "native": null,
+  "point": null,
+  "strict": "click"
+ },
+ {
+  "model": "gta1-7b",
+  "text": "(3854,171)",
+  "size": [
+   3840,
+   2160,
+   3836,
+   2156
+  ],
+  "decision": "invalid",
+  "native": null,
+  "point": null,
+  "strict": "click"
+ },
+ {
+  "model": "gta1-7b",
+  "text": "(3856,203)",
+  "size": [
+   3840,
+   2160,
+   3836,
+   2156
+  ],
+  "decision": "invalid",
+  "native": null,
+  "point": null,
+  "strict": "click"
+ },
+ {
+  "model": "gta1-7b",
+  "text": "(176,731)",
+  "size": [
+   1080,
+   2400,
+   1092,
+   2408
+  ],
+  "decision": "click",
+  "native": [
+   176.0,
+   731.0
+  ],
+  "point": [
+   174.06593406593407,
+   728.5714285714286
+  ],
+  "strict": "click"
+ },
+ {
+  "model": "gta1-7b",
+  "text": "(585,216)",
+  "size": [
+   1920,
+   1080,
+   1932,
+   1092
+  ],
+  "decision": "click",
+  "native": [
+   585.0,
+   216.0
+  ],
+  "point": [
+   581.3664596273292,
+   213.62637362637363
+  ],
+  "strict": "click"
+ },
+ {
+  "model": "gta1-7b",
+  "text": "(1254,93)",
+  "size": [
+   1920,
+   1080,
+   1932,
+   1092
+  ],
+  "decision": "click",
+  "native": [
+   1254.0,
+   93.0
+  ],
+  "point": [
+   1246.2111801242236,
+   91.97802197802197
+  ],
+  "strict": "click"
+ },
+ {
+  "model": "gta1-7b",
+  "text": "(362,223)",
+  "size": [
+   960,
+   540,
+   952,
+   532
+  ],
+  "decision": "click",
+  "native": [
+   362.0,
+   223.0
+  ],
+  "point": [
+   365.0420168067227,
+   226.35338345864662
+  ],
+  "strict": "click"
+ },
+ {
+  "model": "gta1-7b",
+  "text": "(618,226),",
+  "size": [
+   1920,
+   1080,
+   1932,
+   1092
+  ],
+  "decision": "click",
+  "native": [
+   618.0,
+   226.0
+  ],
+  "point": [
+   614.1614906832298,
+   223.5164835164835
+  ],
+  "strict": "invalid"
+ },
+ {
+  "model": "gta1-7b",
+  "text": "<-\n(72,198)",
+  "size": [
+   1080,
+   2400,
+   1092,
+   2408
+  ],
+  "decision": "click",
+  "native": [
+   72.0,
+   198.0
+  ],
+  "point": [
+   71.20879120879121,
+   197.3421926910299
+  ],
+  "strict": "invalid"
+ },
+ {
+  "model": "gta1-7b",
+  "text": "(479,82),(508,82),(450,82)",
+  "size": [
+   1920,
+   1080,
+   1932,
+   1092
+  ],
+  "decision": "click",
+  "native": [
+   450.0,
+   82.0
+  ],
+  "point": [
+   447.2049689440994,
+   81.0989010989011
+  ],
+  "strict": "invalid"
+ },
+ {
+  "model": "gta1-7b",
+  "text": "[1719, 179]",
+  "size": [
+   1920,
+   1080,
+   1932,
+   1092
+  ],
+  "decision": "click",
+  "native": [
+   1719.0,
+   179.0
+  ],
+  "point": [
+   1708.3229813664595,
+   177.03296703296704
+  ],
+  "strict": "invalid"
+ },
+ {
+  "model": "gta1-7b",
+  "text": "(-1,-1)",
+  "size": [
+   1080,
+   2400,
+   1092,
+   2408
+  ],
+  "decision": "refuse",
+  "native": null,
+  "point": null,
+  "strict": "refuse"
+ },
+ {
+  "model": "gta1-7b",
+  "text": "(-1, -1)",
+  "size": [
+   1920,
+   1080,
+   1932,
+   1092
+  ],
+  "decision": "refuse",
+  "native": null,
+  "point": null,
+  "strict": "refuse"
+ },
+ {
+  "model": "gta1-7b",
+  "text": "(-1, -1)",
+  "size": [
+   1080,
+   2400,
+   1092,
+   2408
+  ],
+  "decision": "refuse",
+  "native": null,
+  "point": null,
+  "strict": "refuse"
+ },
+ {
+  "model": "gta1-7b",
+  "text": "(-1,-1)",
+  "size": [
+   1920,
+   1080,
+   1932,
+   1092
+  ],
+  "decision": "refuse",
+  "native": null,
+  "point": null,
+  "strict": "refuse"
+ },
+ {
+  "model": "gta1-7b",
+  "text": "[-1, -1]",
+  "size": [
+   1920,
+   1080,
+   1932,
+   1092
+  ],
+  "decision": "refuse",
+  "native": null,
+  "point": null,
+  "strict": "invalid"
+ },
+ {
+  "model": "gta1-7b",
+  "text": "(-1, -1)</>",
+  "size": [
+   1920,
+   1080,
+   1932,
+   1092
+  ],
+  "decision": "refuse",
+  "native": null,
+  "point": null,
+  "strict": "invalid"
+ },
+ {
+  "model": "gui-owl-1.5-8b",
+  "text": "<tool_call>{\"name\": \"computer\": \"status\": \"failure\"}\n</tool_call>",
+  "size": [
+   1920,
+   1080,
+   1920,
+   1088
+  ],
+  "decision": "invalid",
+  "native": null,
+  "point": null,
+  "strict": "invalid"
+ },
+ {
+  "model": "gui-owl-1.5-8b",
+  "text": "<tool_call>\n{\"name\": \"computer_use\", \"arguments\": {\"action\": \"left_click\", \"coordinate\": [123, 7)\"}}\n</tool_call>",
+  "size": [
+   3840,
+   1080,
+   3840,
+   1088
+  ],
+  "decision": "invalid",
+  "native": null,
+  "point": null,
+  "strict": "invalid"
+ },
+ {
+  "model": "gui-owl-1.5-8b",
+  "text": "<tool_call>\n{\"name\": \"computer_use\", \"arguments\": {\"action\": \"left_click\", \"coordinate\": [592, 425]}}\n</tool_call>",
+  "size": [
+   1080,
+   2400,
+   1088,
+   2400
+  ],
+  "decision": "click",
+  "native": [
+   592.0,
+   425.0
+  ],
+  "point": [
+   639.36,
+   1020.0
+  ],
+  "strict": "click"
+ },
+ {
+  "model": "gui-owl-1.5-8b",
+  "text": "<tool_call>\n{\"name\": \"computer_use\", \"arguments\": {\"action\": \"left_click\", \"coordinate\": [581, 521]}}\n</tool_call>",
+  "size": [
+   1080,
+   2400,
+   1088,
+   2400
+  ],
+  "decision": "click",
+  "native": [
+   581.0,
+   521.0
+  ],
+  "point": [
+   627.48,
+   1250.4
+  ],
+  "strict": "click"
+ },
+ {
+  "model": "gui-owl-1.5-8b",
+  "text": "<tool_call>\n{\"name\": \"computer_use\", \"arguments\": {\"action\": \"left_click\", \"coordinate\": [162, 477]}}\n</tool_call>",
+  "size": [
+   1920,
+   1080,
+   1920,
+   1088
+  ],
+  "decision": "click",
+  "native": [
+   162.0,
+   477.0
+  ],
+  "point": [
+   311.04,
+   515.16
+  ],
+  "strict": "click"
+ },
+ {
+  "model": "gui-owl-1.5-8b",
+  "text": "<tool_call>{\"name\": \"computer_use\", \"arguments\": {\"action\": \"left_click\", \"coordinate\": [97, 599]}}\n</tool_call>",
+  "size": [
+   1920,
+   1080,
+   1920,
+   1088
+  ],
+  "decision": "click",
+  "native": [
+   97.0,
+   599.0
+  ],
+  "point": [
+   186.24,
+   646.92
+  ],
+  "strict": "click"
+ },
+ {
+  "model": "gui-owl-1.5-8b",
+  "text": "<tool_call>\n{\"name\": \"computer_use\",arguments\": {\"action\": \"left_click\", \"coordinate\": [155, 222]}}\n</tool_call>",
+  "size": [
+   1080,
+   2400,
+   1088,
+   2400
+  ],
+  "decision": "click",
+  "native": [
+   155.0,
+   222.0
+  ],
+  "point": [
+   167.4,
+   532.8
+  ],
+  "strict": "invalid"
+ },
+ {
+  "model": "gui-owl-1.5-8b",
+  "text": "<tool_call>\n{\"name\": \"computer_use\",arguments\": {\"action\": \"left_click\", \"coordinate\": [545, 319]}}\n</tool_call>",
+  "size": [
+   1080,
+   2400,
+   1088,
+   2400
+  ],
+  "decision": "click",
+  "native": [
+   545.0,
+   319.0
+  ],
+  "point": [
+   588.6,
+   765.6
+  ],
+  "strict": "invalid"
+ },
+ {
+  "model": "gui-owl-1.5-8b",
+  "text": "<tool_call>\n{\"name\": \"computer_use\", \"arguments\": {\"action\": \"left_click_drag\", \"coordinate\": [774, 193]}}\n</tool_call>",
+  "size": [
+   1920,
+   1080,
+   1920,
+   1088
+  ],
+  "decision": "click",
+  "native": [
+   774.0,
+   193.0
+  ],
+  "point": [
+   1486.08,
+   208.44
+  ],
+  "strict": "invalid"
+ },
+ {
+  "model": "gui-owl-1.5-8b",
+  "text": "<tool_call>{\"name\": \"computer_use\", \"arguments\": {\"action\": \"left_click\", [499, 842]}}\n</tool_call>",
+  "size": [
+   1080,
+   2400,
+   1088,
+   2400
+  ],
+  "decision": "click",
+  "native": [
+   499.0,
+   842.0
+  ],
+  "point": [
+   538.92,
+   2020.8
+  ],
+  "strict": "invalid"
+ },
+ {
+  "model": "gui-owl-1.5-8b",
+  "text": "<tool_call>{\"name\": \"computer_use\", \"arguments\": {\"action\": \"terminate\", \"status\": \"failure\"}}\n</tool_call>",
+  "size": [
+   3838,
+   2068,
+   3840,
+   2080
+  ],
+  "decision": "refuse",
+  "native": null,
+  "point": null,
+  "strict": "refuse"
+ },
+ {
+  "model": "gui-owl-1.5-8b",
+  "text": "<tool_call>{\"name\": \"computer_use\", \"arguments\": {\"action\": \"terminate\", \"status\": \"failure\"}}\n</tool_call>",
+  "size": [
+   4102,
+   2654,
+   3936,
+   2528
+  ],
+  "decision": "refuse",
+  "native": null,
+  "point": null,
+  "strict": "refuse"
+ },
+ {
+  "model": "gui-owl-1.5-8b",
+  "text": "<tool_call>\n{\"name\": \"computer_use\", \"arguments\": {\"action\": \"terminate\", \"status\": \"failure\"}}\n</tool_call>",
+  "size": [
+   2554,
+   1356,
+   2560,
+   1344
+  ],
+  "decision": "refuse",
+  "native": null,
+  "point": null,
+  "strict": "refuse"
+ },
+ {
+  "model": "gui-owl-1.5-8b",
+  "text": "<tool_call>\n{\"name\": \"computer_use\", \"arguments\": {\"action\": \"terminate\", \"status\": \"failure\"}}\n</tool_call>",
+  "size": [
+   2560,
+   1600,
+   2560,
+   1600
+  ],
+  "decision": "refuse",
+  "native": null,
+  "point": null,
+  "strict": "refuse"
+ },
+ {
+  "model": "gui-owl-1.5-8b",
+  "text": "<tool_call>{\"name\": \"computer_use\", \"arguments\": {\"action\": \"terminate\", \"status\": \"failure\"}}\n",
+  "size": [
+   1080,
+   2400,
+   1088,
+   2400
+  ],
+  "decision": "refuse",
+  "native": null,
+  "point": null,
+  "strict": "invalid"
+ },
+ {
+  "model": "gui-owl-1.5-8b",
+  "text": "<tool_call>{\"name\": \"computer_use\",arguments\": {\"action\": \"terminate\", \"status\": \"failure\"}}\n</tool_call>",
+  "size": [
+   1080,
+   2400,
+   1088,
+   2400
+  ],
+  "decision": "refuse",
+  "native": null,
+  "point": null,
+  "strict": "invalid"
+ },
+ {
+  "model": "gui-owl-1.5-8b",
+  "text": "<tool_call>{\"name\": \"computer_use\",arguments\": {\"action\": \"terminate\", \"status\": \"failure\"}}\n</tool_call>",
+  "size": [
+   1920,
+   1080,
+   1920,
+   1088
+  ],
+  "decision": "refuse",
+  "native": null,
+  "point": null,
+  "strict": "invalid"
+ },
+ {
+  "model": "gui-owl-1.5-8b",
+  "text": "<tool_call>{\"name\": \"computer_use\", \"arguments\": {\"action\": \"terminate\", \"status\": \"success\"}}\n",
+  "size": [
+   1080,
+   2400,
+   1088,
+   2400
+  ],
+  "decision": "refuse",
+  "native": null,
+  "point": null,
+  "strict": "invalid"
+ },
+ {
+  "model": "holo4-27b",
+  "text": "{\"x\":330,\"y\":100\"}",
+  "size": [
+   1920,
+   1080,
+   1920,
+   1088
+  ],
+  "decision": "invalid",
+  "native": null,
+  "point": null,
+  "strict": "invalid"
+ },
+ {
+  "model": "holo4-27b",
+  "text": "{\"x\": 567, y\": 287}",
+  "size": [
+   1080,
+   2400,
+   1088,
+   2400
+  ],
+  "decision": "invalid",
+  "native": null,
+  "point": null,
+  "strict": "invalid"
+ },
+ {
+  "model": "holo4-27b",
+  "text": "{\"x\": 577, y\": 466}",
+  "size": [
+   1080,
+   2400,
+   1088,
+   2400
+  ],
+  "decision": "invalid",
+  "native": null,
+  "point": null,
+  "strict": "invalid"
+ },
+ {
+  "model": "holo4-27b",
+  "text": "{\"x\": 567, 334}",
+  "size": [
+   1080,
+   2400,
+   1088,
+   2400
+  ],
+  "decision": "invalid",
+  "native": null,
+  "point": null,
+  "strict": "invalid"
+ },
+ {
+  "model": "holo4-27b",
+  "text": "{\"x\":916,\"y\":684}",
+  "size": [
+   3840,
+   2160,
+   3840,
+   2176
+  ],
+  "decision": "click",
+  "native": [
+   916.0,
+   684.0
+  ],
+  "point": [
+   3517.44,
+   1477.44
+  ],
+  "strict": "click"
+ },
+ {
+  "model": "holo4-27b",
+  "text": "{\"x\":38,\"y\":947}",
+  "size": [
+   1080,
+   2400,
+   1088,
+   2400
+  ],
+  "decision": "click",
+  "native": [
+   38.0,
+   947.0
+  ],
+  "point": [
+   41.04,
+   2272.8
+  ],
+  "strict": "click"
+ },
+ {
+  "model": "holo4-27b",
+  "text": "{\"x\":343,\"y\":152}",
+  "size": [
+   1920,
+   1080,
+   1920,
+   1088
+  ],
+  "decision": "click",
+  "native": [
+   343.0,
+   152.0
+  ],
+  "point": [
+   658.56,
+   164.16
+  ],
+  "strict": "click"
+ },
+ {
+  "model": "holo4-27b",
+  "text": "{\"x\":656,\"y\":143}",
+  "size": [
+   2560,
+   1440,
+   2560,
+   1440
+  ],
+  "decision": "click",
+  "native": [
+   656.0,
+   143.0
+  ],
+  "point": [
+   1679.36,
+   205.92
+  ],
+  "strict": "click"
+ },
+ {
+  "model": "holo4-27b",
+  "text": "{\"x\":103,\"y\":32,\"y2\":32}",
+  "size": [
+   3840,
+   1080,
+   3840,
+   1088
+  ],
+  "decision": "click",
+  "native": [
+   103.0,
+   32.0
+  ],
+  "point": [
+   395.52,
+   34.56
+  ],
+  "strict": "invalid"
+ },
+ {
+  "model": "holo4-27b",
+  "text": "{\"x\":-1,\"y\":-1}",
+  "size": [
+   1920,
+   1080,
+   1920,
+   1088
+  ],
+  "decision": "refuse",
+  "native": null,
+  "point": null,
+  "strict": "refuse"
+ },
+ {
+  "model": "holo4-27b",
+  "text": "{\"x\":-1,\"y\":-1}",
+  "size": [
+   1080,
+   2400,
+   1088,
+   2400
+  ],
+  "decision": "refuse",
+  "native": null,
+  "point": null,
+  "strict": "refuse"
+ },
+ {
+  "model": "internvl3.5-8b",
+  "text": "[[75.5, 70.5, 98, 67]]",
+  "size": [
+   1920,
+   1080,
+   1920,
+   1080
+  ],
+  "decision": "invalid",
+  "native": null,
+  "point": null,
+  "strict": "invalid"
+ },
+ {
+  "model": "internvl3.5-8b",
+  "text": "[[72, 75, 68.5, 81.5]]",
+  "size": [
+   1920,
+   1080,
+   1920,
+   1080
+  ],
+  "decision": "invalid",
+  "native": null,
+  "point": null,
+  "strict": "invalid"
+ },
+ {
+  "model": "internvl3.5-8b",
+  "text": "[[814, 947, 814, -1]]",
+  "size": [
+   1920,
+   1080,
+   1920,
+   1080
+  ],
+  "decision": "invalid",
+  "native": null,
+  "point": null,
+  "strict": "invalid"
+ },
+ {
+  "model": "internvl3.5-8b",
+  "text": "[[88.5, 803.5, 104, 800.5]]",
+  "size": [
+   1920,
+   1080,
+   1920,
+   1080
+  ],
+  "decision": "invalid",
+  "native": null,
+  "point": null,
+  "strict": "invalid"
+ },
+ {
+  "model": "internvl3.5-8b",
+  "text": "[[425, 130, 443, 147]]",
+  "size": [
+   1920,
+   1080,
+   1920,
+   1080
+  ],
+  "decision": "click",
+  "native": [
+   434.0,
+   138.5
+  ],
+  "point": [
+   833.28,
+   149.58
+  ],
+  "strict": "click"
+ },
+ {
+  "model": "internvl3.5-8b",
+  "text": "[[138, 50, 150, 68]]",
+  "size": [
+   3840,
+   1080,
+   3840,
+   1080
+  ],
+  "decision": "click",
+  "native": [
+   144.0,
+   59.0
+  ],
+  "point": [
+   552.96,
+   63.72
+  ],
+  "strict": "click"
+ },
+ {
+  "model": "internvl3.5-8b",
+  "text": "[[388, 363, 420, 377]]",
+  "size": [
+   2880,
+   1800,
+   2880,
+   1800
+  ],
+  "decision": "click",
+  "native": [
+   404.0,
+   370.0
+  ],
+  "point": [
+   1163.52,
+   666.0
+  ],
+  "strict": "click"
+ },
+ {
+  "model": "internvl3.5-8b",
+  "text": "[[838, 225, 858, 242]]",
+  "size": [
+   1920,
+   1080,
+   1920,
+   1080
+  ],
+  "decision": "click",
+  "native": [
+   848.0,
+   233.5
+  ],
+  "point": [
+   1628.16,
+   252.18
+  ],
+  "strict": "click"
+ },
+ {
+  "model": "internvl3.5-8b",
+  "text": "[[197.5, 163], [222.5, 160]]",
+  "size": [
+   1920,
+   1080,
+   1920,
+   1080
+  ],
+  "decision": "click",
+  "native": [
+   222.5,
+   160.0
+  ],
+  "point": [
+   427.2,
+   172.8
+  ],
+  "strict": "invalid"
+ },
+ {
+  "model": "internvl3.5-8b",
+  "text": "[[567.5, 888]]",
+  "size": [
+   1920,
+   1080,
+   1920,
+   1080
+  ],
+  "decision": "click",
+  "native": [
+   567.5,
+   888.0
+  ],
+  "point": [
+   1089.6,
+   959.04
+  ],
+  "strict": "invalid"
+ },
+ {
+  "model": "internvl3.5-8b",
+  "text": "[[625.5, 672.5]]",
+  "size": [
+   1920,
+   1080,
+   1920,
+   1080
+  ],
+  "decision": "click",
+  "native": [
+   625.5,
+   672.5
+  ],
+  "point": [
+   1200.96,
+   726.3
+  ],
+  "strict": "invalid"
+ },
+ {
+  "model": "internvl3.5-8b",
+  "text": "[[65.5, 98.5]]",
+  "size": [
+   1920,
+   1080,
+   1920,
+   1080
+  ],
+  "decision": "click",
+  "native": [
+   65.5,
+   98.5
+  ],
+  "point": [
+   125.76,
+   106.38
+  ],
+  "strict": "invalid"
+ },
+ {
+  "model": "internvl3.5-8b",
+  "text": "[[-1, -1, -1, -1]]",
+  "size": [
+   2624,
+   1696,
+   2624,
+   1696
+  ],
+  "decision": "refuse",
+  "native": null,
+  "point": null,
+  "strict": "refuse"
+ },
+ {
+  "model": "internvl3.5-8b",
+  "text": "[[-1, -1, -1, -1]]",
+  "size": [
+   1920,
+   1080,
+   1920,
+   1080
+  ],
+  "decision": "refuse",
+  "native": null,
+  "point": null,
+  "strict": "refuse"
+ },
+ {
+  "model": "internvl3.5-8b",
+  "text": "[[-1, -1, -1, -1]]",
+  "size": [
+   2300,
+   1590,
+   2300,
+   1590
+  ],
+  "decision": "refuse",
+  "native": null,
+  "point": null,
+  "strict": "refuse"
+ },
+ {
+  "model": "internvl3.5-8b",
+  "text": "[[-1, -1, -1, -1]]",
+  "size": [
+   1078,
+   1974,
+   1078,
+   1974
+  ],
+  "decision": "refuse",
+  "native": null,
+  "point": null,
+  "strict": "refuse"
+ },
+ {
+  "model": "internvl3.5-8b",
+  "text": "[[[-1, -1, -1, -1]]",
+  "size": [
+   1920,
+   1080,
+   1920,
+   1080
+  ],
+  "decision": "refuse",
+  "native": null,
+  "point": null,
+  "strict": "invalid"
+ },
+ {
+  "model": "internvl3.5-8b",
+  "text": "[[[-1, -1, -1, -1]]",
+  "size": [
+   1080,
+   2400,
+   1080,
+   2400
+  ],
+  "decision": "refuse",
+  "native": null,
+  "point": null,
+  "strict": "invalid"
+ },
+ {
+  "model": "jedi-7b",
+  "text": "<tool_call>\n{\"name\": \"computer_use\", \"arguments\": {\"action\": \"type\", \"text\": \"Riverside Walk\"}}\n</tool_call>",
+  "size": [
+   1080,
+   2400,
+   952,
+   2156
+  ],
+  "decision": "invalid",
+  "native": null,
+  "point": null,
+  "strict": "invalid"
+ },
+ {
+  "model": "jedi-7b",
+  "text": "<tool_call>\n{\"name\": \"computer_use\", \"arguments\": {\"action\": \"type\", \"text\": \"Route\"}}\n</tool_call>",
+  "size": [
+   1080,
+   2400,
+   952,
+   2156
+  ],
+  "decision": "invalid",
+  "native": null,
+  "point": null,
+  "strict": "invalid"
+ },
+ {
+  "model": "jedi-7b",
+  "text": "<tool_call>\n{\"name\": \"computer_use\", \"arguments\": {\"action\": \"left_click\", \"coordinate\": [1900000, 1000000]}}\n</tool_call>",
+  "size": [
+   1920,
+   1080,
+   1932,
+   1092
+  ],
+  "decision": "invalid",
+  "native": null,
+  "point": null,
+  "strict": "click"
+ },
+ {
+  "model": "jedi-7b",
+  "text": "<tool_call>\n{\"name\": \"computer_use\", \"arguments\": {\"action\": \"mouse_move\", \"coordinate\": [3460590, 1110198]}}\n</tool_call>",
+  "size": [
+   3840,
+   2160,
+   1932,
+   1064
+  ],
+  "decision": "invalid",
+  "native": null,
+  "point": null,
+  "strict": "click"
+ },
+ {
+  "model": "jedi-7b",
+  "text": "<tool_call>\n{\"name\": \"computer_use\", \"arguments\": {\"action\": \"left_click\", \"coordinate\": [253, 666]}}\n</tool_call>",
+  "size": [
+   1080,
+   2400,
+   952,
+   2156
+  ],
+  "decision": "click",
+  "native": [
+   253.0,
+   666.0
+  ],
+  "point": [
+   287.01680672268907,
+   741.3729128014842
+  ],
+  "strict": "click"
+ },
+ {
+  "model": "jedi-7b",
+  "text": "<tool_call>\n{\"name\": \"computer_use\", \"arguments\": {\"action\": \"left_click\", \"coordinate\": [757, 586]}}\n</tool_call>",
+  "size": [
+   1920,
+   1178,
+   1848,
+   1120
+  ],
+  "decision": "click",
+  "native": [
+   757.0,
+   586.0
+  ],
+  "point": [
+   786.4935064935065,
+   616.3464285714285
+  ],
+  "strict": "click"
+ },
+ {
+  "model": "jedi-7b",
+  "text": "<tool_call>\n{\"name\": \"computer_use\", \"arguments\": {\"action\": \"left_click\", \"coordinate\": [1071, 657]}}\n</tool_call>",
+  "size": [
+   1920,
+   1080,
+   1932,
+   1092
+  ],
+  "decision": "click",
+  "native": [
+   1071.0,
+   657.0
+  ],
+  "point": [
+   1064.3478260869565,
+   649.7802197802198
+  ],
+  "strict": "click"
+ },
+ {
+  "model": "jedi-7b",
+  "text": "<tool_call>\n{\"name\": \"computer_use\", \"arguments\": {\"action\": \"left_click\", \"coordinate\": [114, 49]}}\n</tool_call>",
+  "size": [
+   1920,
+   1080,
+   1932,
+   1092
+  ],
+  "decision": "click",
+  "native": [
+   114.0,
+   49.0
+  ],
+  "point": [
+   113.2919254658385,
+   48.46153846153846
+  ],
+  "strict": "click"
+ },
+ {
+  "model": "jedi-7b",
+  "text": "<tool_call>\n{\"name\": \"computer_use\", \"arguments\": {\"action\": \"left_click\", [191, 756]}}\n</tool_call>",
+  "size": [
+   1920,
+   1080,
+   1932,
+   1092
+  ],
+  "decision": "click",
+  "native": [
+   191.0,
+   756.0
+  ],
+  "point": [
+   189.8136645962733,
+   747.6923076923077
+  ],
+  "strict": "invalid"
+ },
+ {
+  "model": "jedi-7b",
+  "text": "<tool_call>\n{\"name\": \"computer_use\", \"arguments\": {\"action\": \"left_click\", [747, 425]}}\n</tool_call>",
+  "size": [
+   1920,
+   1080,
+   1932,
+   1092
+  ],
+  "decision": "click",
+  "native": [
+   747.0,
+   425.0
+  ],
+  "point": [
+   742.360248447205,
+   420.3296703296703
+  ],
+  "strict": "invalid"
+ },
+ {
+  "model": "jedi-7b",
+  "text": "<tool_call>\n{\"name\": \"computer_use\", \"arguments\": {\"action\": \"left_click\", [194, 538]}}\n</tool_call>",
+  "size": [
+   1920,
+   1080,
+   1932,
+   1092
+  ],
+  "decision": "click",
+  "native": [
+   194.0,
+   538.0
+  ],
+  "point": [
+   192.7950310559006,
+   532.0879120879121
+  ],
+  "strict": "invalid"
+ },
+ {
+  "model": "jedi-7b",
+  "text": "<tool_call>\n{\"name\": \"computer_use\", \"arguments\": {\"action\": \"left_click\", [1195, 691]}}\n</tool_call>",
+  "size": [
+   1920,
+   1080,
+   1932,
+   1092
+  ],
+  "decision": "click",
+  "native": [
+   1195.0,
+   691.0
+  ],
+  "point": [
+   1187.5776397515529,
+   683.4065934065934
+  ],
+  "strict": "invalid"
+ },
+ {
+  "model": "jedi-7b",
+  "text": "<tool_call>\n{\"name\": \"computer_use\", \"arguments\": {\"action\": \"wait\", \"time\": 10}}\n</tool_call>",
+  "size": [
+   3024,
+   1890,
+   1820,
+   1148
+  ],
+  "decision": "refuse",
+  "native": null,
+  "point": null,
+  "strict": "refuse"
+ },
+ {
+  "model": "jedi-7b",
+  "text": "<tool_call>\n{\"name\": \"computer_use\", \"arguments\": {\"action\": \"wait\", \"time\": 10}}\n</tool_call>",
+  "size": [
+   3840,
+   2160,
+   1932,
+   1064
+  ],
+  "decision": "refuse",
+  "native": null,
+  "point": null,
+  "strict": "refuse"
+ },
+ {
+  "model": "jedi-7b",
+  "text": "<tool_call>\n{\"name\": \"computer_use\", \"arguments\": {\"action\": \"wait\", \"time\": 10}}\n</tool_call>",
+  "size": [
+   1080,
+   2340,
+   980,
+   2128
+  ],
+  "decision": "refuse",
+  "native": null,
+  "point": null,
+  "strict": "refuse"
+ },
+ {
+  "model": "jedi-7b",
+  "text": "<tool_call>\n{\"name\": \"computer_use\", \"arguments\": {\"action\": \"wait\", \"time\": 10}}\n</tool_call>",
+  "size": [
+   2624,
+   1696,
+   1792,
+   1148
+  ],
+  "decision": "refuse",
+  "native": null,
+  "point": null,
+  "strict": "refuse"
+ },
+ {
+  "model": "qwen2.5-vl-7b",
+  "text": "There are no sixth tabs in the current UI state.",
+  "size": [
+   1920,
+   1080,
+   1932,
+   1092
+  ],
+  "decision": "invalid",
+  "native": null,
+  "point": null,
+  "strict": "invalid"
+ },
+ {
+  "model": "qwen2.5-vl-7b",
+  "text": "[1014,2158,1005,2189]",
+  "size": [
+   1080,
+   2616,
+   1092,
+   2604
+  ],
+  "decision": "invalid",
+  "native": null,
+  "point": null,
+  "strict": "invalid"
+ },
+ {
+  "model": "qwen2.5-vl-7b",
+  "text": "There are no five feeds in the list. The list contains four feeds: \"Studio Sessions,\" \"Repair Cafe Radio,\" \"Neighbourhood Makers (ended),\" and \"NASA Curious Universe.\"",
+  "size": [
+   1080,
+   2400,
+   1092,
+   2408
+  ],
+  "decision": "invalid",
+  "native": null,
+  "point": null,
+  "strict": "invalid"
+ },
+ {
+  "model": "qwen2.5-vl-7b",
+  "text": "[354, 73, 368, 71]",
+  "size": [
+   1920,
+   1080,
+   1932,
+   1092
+  ],
+  "decision": "invalid",
+  "native": null,
+  "point": null,
+  "strict": "invalid"
+ },
+ {
+  "model": "qwen2.5-vl-7b",
+  "text": "[1931,336,1948,353]",
+  "size": [
+   1920,
+   1080,
+   1932,
+   1092
+  ],
+  "decision": "invalid",
+  "native": null,
+  "point": null,
+  "strict": "click"
+ },
+ {
+  "model": "qwen2.5-vl-7b",
+  "text": "[3820,418,3860,440]",
+  "size": [
+   3840,
+   2160,
+   3836,
+   2156
+  ],
+  "decision": "invalid",
+  "native": null,
+  "point": null,
+  "strict": "click"
+ },
+ {
+  "model": "qwen2.5-vl-7b",
+  "text": "[2321,882,2942,945]",
+  "size": [
+   2560,
+   1440,
+   2548,
+   1428
+  ],
+  "decision": "invalid",
+  "native": null,
+  "point": null,
+  "strict": "click"
+ },
+ {
+  "model": "qwen2.5-vl-7b",
+  "text": "[1922,218,1949,245]",
+  "size": [
+   1920,
+   1080,
+   1932,
+   1092
+  ],
+  "decision": "invalid",
+  "native": null,
+  "point": null,
+  "strict": "click"
+ },
+ {
+  "model": "qwen2.5-vl-7b",
+  "text": "[1000,173,1054,214]",
+  "size": [
+   1080,
+   2400,
+   1092,
+   2408
+  ],
+  "decision": "click",
+  "native": [
+   1027.0,
+   193.5
+  ],
+  "point": [
+   1015.7142857142857,
+   192.85714285714286
+  ],
+  "strict": "click"
+ },
+ {
+  "model": "qwen2.5-vl-7b",
+  "text": "[1874, 45.5, 1874, 45.5]",
+  "size": [
+   1920,
+   1080,
+   1932,
+   1092
+  ],
+  "decision": "click",
+  "native": [
+   1874.0,
+   45.5
+  ],
+  "point": [
+   1862.3602484472049,
+   45.0
+  ],
+  "strict": "click"
+ },
+ {
+  "model": "qwen2.5-vl-7b",
+  "text": "[18,1038,64,1086]",
+  "size": [
+   1920,
+   1080,
+   1932,
+   1092
+  ],
+  "decision": "click",
+  "native": [
+   41.0,
+   1062.0
+  ],
+  "point": [
+   40.745341614906835,
+   1050.3296703296703
+  ],
+  "strict": "click"
+ },
+ {
+  "model": "qwen2.5-vl-7b",
+  "text": "[139,305,213,359]",
+  "size": [
+   1708,
+   1556,
+   1708,
+   1568
+  ],
+  "decision": "click",
+  "native": [
+   176.0,
+   332.0
+  ],
+  "point": [
+   176.0,
+   329.4591836734694
+  ],
+  "strict": "click"
+ },
+ {
+  "model": "qwen2.5-vl-7b",
+  "text": "[937.5, 1938.5]",
+  "size": [
+   1080,
+   2400,
+   1092,
+   2408
+  ],
+  "decision": "click",
+  "native": [
+   937.5,
+   1938.5
+  ],
+  "point": [
+   927.1978021978022,
+   1932.0598006644518
+  ],
+  "strict": "invalid"
+ },
+ {
+  "model": "qwen2.5-vl-7b",
+  "text": "[277,170.5]",
+  "size": [
+   1920,
+   1080,
+   1932,
+   1092
+  ],
+  "decision": "click",
+  "native": [
+   277.0,
+   170.5
+  ],
+  "point": [
+   275.27950310559004,
+   168.62637362637363
+  ],
+  "strict": "invalid"
+ },
+ {
+  "model": "qwen2.5-vl-7b",
+  "text": "[1287, 475]",
+  "size": [
+   1920,
+   1080,
+   1932,
+   1092
+  ],
+  "decision": "click",
+  "native": [
+   1287.0,
+   475.0
+  ],
+  "point": [
+   1279.0062111801242,
+   469.7802197802198
+  ],
+  "strict": "invalid"
+ },
+ {
+  "model": "qwen2.5-vl-7b",
+  "text": "[1121.5, 343]",
+  "size": [
+   1920,
+   1080,
+   1932,
+   1092
+  ],
+  "decision": "click",
+  "native": [
+   1121.5,
+   343.0
+  ],
+  "point": [
+   1114.5341614906831,
+   339.2307692307692
+  ],
+  "strict": "invalid"
+ },
+ {
+  "model": "qwen2.5-vl-7b",
+  "text": "[-1,-1,-1,-1]",
+  "size": [
+   3024,
+   1890,
+   3024,
+   1904
+  ],
+  "decision": "refuse",
+  "native": null,
+  "point": null,
+  "strict": "refuse"
+ },
+ {
+  "model": "qwen2.5-vl-7b",
+  "text": "[-1,-1,-1,-1]",
+  "size": [
+   2560,
+   1440,
+   2548,
+   1428
+  ],
+  "decision": "refuse",
+  "native": null,
+  "point": null,
+  "strict": "refuse"
+ },
+ {
+  "model": "qwen2.5-vl-7b",
+  "text": "[-1,-1,-1,-1]",
+  "size": [
+   3456,
+   2160,
+   3444,
+   2156
+  ],
+  "decision": "refuse",
+  "native": null,
+  "point": null,
+  "strict": "refuse"
+ },
+ {
+  "model": "qwen2.5-vl-7b",
+  "text": "[-1,-1,-1,-1]",
+  "size": [
+   1170,
+   2532,
+   1176,
+   2520
+  ],
+  "decision": "refuse",
+  "native": null,
+  "point": null,
+  "strict": "refuse"
+ },
+ {
+  "model": "qwen3.5-9b",
+  "text": "[1, -1]",
+  "size": [
+   1080,
+   2400,
+   1088,
+   2400
+  ],
+  "decision": "invalid",
+  "native": null,
+  "point": null,
+  "strict": "invalid"
+ },
+ {
+  "model": "qwen3.5-9b",
+  "text": "NOT POSSIBLE",
+  "size": [
+   1080,
+   2616,
+   1088,
+   2624
+  ],
+  "decision": "invalid",
+  "native": null,
+  "point": null,
+  "strict": "invalid"
+ },
+ {
+  "model": "qwen3.5-9b",
+  "text": "[100,-1]",
+  "size": [
+   1080,
+   2400,
+   1088,
+   2400
+  ],
+  "decision": "invalid",
+  "native": null,
+  "point": null,
+  "strict": "invalid"
+ },
+ {
+  "model": "qwen3.5-9b",
+  "text": "[17, -1]",
+  "size": [
+   1080,
+   2400,
+   1088,
+   2400
+  ],
+  "decision": "invalid",
+  "native": null,
+  "point": null,
+  "strict": "invalid"
+ },
+ {
+  "model": "qwen3.5-9b",
+  "text": "[487,883]",
+  "size": [
+   1920,
+   1178,
+   1920,
+   1184
+  ],
+  "decision": "click",
+  "native": [
+   487.0,
+   883.0
+  ],
+  "point": [
+   935.04,
+   1040.174
+  ],
+  "strict": "click"
+ },
+ {
+  "model": "qwen3.5-9b",
+  "text": "[553, 605]",
+  "size": [
+   3840,
+   2160,
+   3840,
+   2176
+  ],
+  "decision": "click",
+  "native": [
+   553.0,
+   605.0
+  ],
+  "point": [
+   2123.52,
+   1306.8
+  ],
+  "strict": "click"
+ },
+ {
+  "model": "qwen3.5-9b",
+  "text": "[724, 585]",
+  "size": [
+   1920,
+   1080,
+   1920,
+   1088
+  ],
+  "decision": "click",
+  "native": [
+   724.0,
+   585.0
+  ],
+  "point": [
+   1390.08,
+   631.8
+  ],
+  "strict": "click"
+ },
+ {
+  "model": "qwen3.5-9b",
+  "text": "[297, 219]",
+  "size": [
+   2360,
+   1640,
+   2368,
+   1632
+  ],
+  "decision": "click",
+  "native": [
+   297.0,
+   219.0
+  ],
+  "point": [
+   700.92,
+   359.16
+  ],
+  "strict": "click"
+ },
+ {
+  "model": "qwen3.5-9b",
+  "text": "[-1,-1]",
+  "size": [
+   1080,
+   2400,
+   1088,
+   2400
+  ],
+  "decision": "refuse",
+  "native": null,
+  "point": null,
+  "strict": "refuse"
+ },
+ {
+  "model": "qwen3.5-9b",
+  "text": "[-1,-1]",
+  "size": [
+   3456,
+   1982,
+   3456,
+   1984
+  ],
+  "decision": "refuse",
+  "native": null,
+  "point": null,
+  "strict": "refuse"
+ },
+ {
+  "model": "qwen3.5-9b",
+  "text": "[-1,-1]",
+  "size": [
+   3024,
+   1964,
+   3008,
+   1952
+  ],
+  "decision": "refuse",
+  "native": null,
+  "point": null,
+  "strict": "refuse"
+ },
+ {
+  "model": "qwen3.5-9b",
+  "text": "[-1,-1]",
+  "size": [
+   1080,
+   2340,
+   1088,
+   2336
+  ],
+  "decision": "refuse",
+  "native": null,
+  "point": null,
+  "strict": "refuse"
+ },
+ {
+  "model": "qwen3.5-9b",
+  "text": "The instruction is to open the message titled “Book meeting room”. However, examining the list of messages in the UI, there is no message with that exact title. The closest match is “Book quiet room”, which is a different title. Since the requested message does not exist in the current UI state, the action cannot be performed.\n\n[-1,-1]",
+  "size": [
+   1920,
+   1080,
+   1920,
+   1088
+  ],
+  "decision": "refuse",
+  "native": null,
+  "point": null,
+  "strict": "invalid"
+ },
+ {
+  "model": "qwen3.8-27b",
+  "text": "[-8,-25]",
+  "size": [
+   1920,
+   1080,
+   1920,
+   1088
+  ],
+  "decision": "invalid",
+  "native": null,
+  "point": null,
+  "strict": "invalid"
+ },
+ {
+  "model": "qwen3.8-27b",
+  "text": "920, 77",
+  "size": [
+   1080,
+   2616,
+   1088,
+   2624
+  ],
+  "decision": "invalid",
+  "native": null,
+  "point": null,
+  "strict": "invalid"
+ },
+ {
+  "model": "qwen3.8-27b",
+  "text": "744, 80",
+  "size": [
+   1080,
+   2616,
+   1088,
+   2624
+  ],
+  "decision": "invalid",
+  "native": null,
+  "point": null,
+  "strict": "invalid"
+ },
+ {
+  "model": "qwen3.8-27b",
+  "text": "881, 851",
+  "size": [
+   1080,
+   2616,
+   1088,
+   2624
+  ],
+  "decision": "invalid",
+  "native": null,
+  "point": null,
+  "strict": "invalid"
+ },
+ {
+  "model": "qwen3.8-27b",
+  "text": "[1015, 784]",
+  "size": [
+   1920,
+   1178,
+   1920,
+   1184
+  ],
+  "decision": "invalid",
+  "native": null,
+  "point": null,
+  "strict": "click"
+ },
+ {
+  "model": "qwen3.8-27b",
+  "text": "[1147,302]",
+  "size": [
+   1920,
+   1178,
+   1920,
+   1184
+  ],
+  "decision": "invalid",
+  "native": null,
+  "point": null,
+  "strict": "click"
+ },
+ {
+  "model": "qwen3.8-27b",
+  "text": "[1015, 1270]",
+  "size": [
+   1920,
+   1178,
+   1920,
+   1184
+  ],
+  "decision": "invalid",
+  "native": null,
+  "point": null,
+  "strict": "click"
+ },
+ {
+  "model": "qwen3.8-27b",
+  "text": "[897, 909]",
+  "size": [
+   1080,
+   2400,
+   1088,
+   2400
+  ],
+  "decision": "click",
+  "native": [
+   897.0,
+   909.0
+  ],
+  "point": [
+   968.76,
+   2181.6
+  ],
+  "strict": "click"
+ },
+ {
+  "model": "qwen3.8-27b",
+  "text": "[87, 265]",
+  "size": [
+   1920,
+   1080,
+   1920,
+   1088
+  ],
+  "decision": "click",
+  "native": [
+   87.0,
+   265.0
+  ],
+  "point": [
+   167.04,
+   286.2
+  ],
+  "strict": "click"
+ },
+ {
+  "model": "qwen3.8-27b",
+  "text": "[266, 188]",
+  "size": [
+   1920,
+   1080,
+   1920,
+   1088
+  ],
+  "decision": "click",
+  "native": [
+   266.0,
+   188.0
+  ],
+  "point": [
+   510.72,
+   203.04
+  ],
+  "strict": "click"
+ },
+ {
+  "model": "qwen3.8-27b",
+  "text": "[982,379]",
+  "size": [
+   2560,
+   1440,
+   2560,
+   1440
+  ],
+  "decision": "click",
+  "native": [
+   982.0,
+   379.0
+  ],
+  "point": [
+   2513.92,
+   545.76
+  ],
+  "strict": "click"
+ },
+ {
+  "model": "qwen3.8-27b",
+  "text": "(889, 851)",
+  "size": [
+   1080,
+   2616,
+   1088,
+   2624
+  ],
+  "decision": "click",
+  "native": [
+   889.0,
+   851.0
+  ],
+  "point": [
+   960.12,
+   2226.216
+  ],
+  "strict": "invalid"
+ },
+ {
+  "model": "qwen3.8-27b",
+  "text": "The target element \"Share\" button is present and enabled. Although the instruction mentions a \"red background\", the button in the image is blue. However, it is the only \"Share\" button at the bottom, so it is the intended target.\n\nCoordinates:\nx: 500 (center horizontally)\ny: 918 (approximate vertical center of the button)\n\n[500, 918]",
+  "size": [
+   1080,
+   2340,
+   1088,
+   2336
+  ],
+  "decision": "click",
+  "native": [
+   500.0,
+   918.0
+  ],
+  "point": [
+   540.0,
+   2148.12
+  ],
+  "strict": "invalid"
+ },
+ {
+  "model": "qwen3.8-27b",
+  "text": "The previous click at [285, 104] had no effect, likely because it targeted the text label rather than the interactive icon. The \"Rollback\" button consists of an icon (a curved arrow) and a text label. The icon is located to the left of the text. Based on the layout, the icon is centered around x=265, y=98.\n\n[265, 98]",
+  "size": [
+   1920,
+   1080,
+   1920,
+   1088
+  ],
+  "decision": "click",
+  "native": [
+   265.0,
+   98.0
+  ],
+  "point": [
+   508.8,
+   105.84
+  ],
+  "strict": "invalid"
+ },
+ {
+  "model": "qwen3.8-27b",
+  "text": "Based on the analysis of the image, there is a small pop-up window (a tooltip or context menu) visible near the bottom center of the screen, overlaying the filmstrip. This pop-up contains information about the file \"pinboard_session.png\" and has a small 'x' button in its bottom-left corner to close it.\n\nThe coordinates for this 'x' button are approximately:\nx: 490\ny: 982\n\n[490, 982]",
+  "size": [
+   1920,
+   1080,
+   1920,
+   1088
+  ],
+  "decision": "click",
+  "native": [
+   490.0,
+   982.0
+  ],
+  "point": [
+   940.8,
+   1060.56
+  ],
+  "strict": "invalid"
+ },
+ {
+  "model": "qwen3.8-27b",
+  "text": "[-1, -1]",
+  "size": [
+   2554,
+   1356,
+   2560,
+   1344
+  ],
+  "decision": "refuse",
+  "native": null,
+  "point": null,
+  "strict": "refuse"
+ },
+ {
+  "model": "qwen3.8-27b",
+  "text": "[-1, -1]",
+  "size": [
+   960,
+   540,
+   960,
+   544
+  ],
+  "decision": "refuse",
+  "native": null,
+  "point": null,
+  "strict": "refuse"
+ },
+ {
+  "model": "qwen3.8-27b",
+  "text": "[-1, -1]",
+  "size": [
+   3824,
+   2110,
+   3840,
+   2112
+  ],
+  "decision": "refuse",
+  "native": null,
+  "point": null,
+  "strict": "refuse"
+ },
+ {
+  "model": "qwen3.8-27b",
+  "text": "[-1, -1]",
+  "size": [
+   2160,
+   1381,
+   2176,
+   1376
+  ],
+  "decision": "refuse",
+  "native": null,
+  "point": null,
+  "strict": "refuse"
+ },
+ {
+  "model": "qwen3.8-27b",
+  "text": "Based on the provided screenshot, there is no open pop-up, modal, or overlay visible on the screen. The interface shows a standard web page view in a mobile browser.\n\nTherefore, the coordinates are [-1, -1].\n\n[-1, -1]",
+  "size": [
+   1080,
+   2400,
+   1088,
+   2400
+  ],
+  "decision": "refuse",
+  "native": null,
+  "point": null,
+  "strict": "invalid"
+ },
+ {
+  "model": "qwen3.8-27b",
+  "text": "Based on the provided image, there is no back arrow icon in the upper-left corner of the screen. The upper-left corner contains a hamburger menu icon (three horizontal lines). Therefore, the requested action cannot be performed.\n\n[-1, -1]",
+  "size": [
+   1080,
+   2340,
+   1088,
+   2336
+  ],
+  "decision": "refuse",
+  "native": null,
+  "point": null,
+  "strict": "invalid"
+ },
+ {
+  "model": "qwen3.8-27b",
+  "text": "Based on the visual evidence, there is no open pop-up window or dialog box on the screen. The menu visible on the right side is a standard dropdown menu from the application's menu bar, not a pop-up window. Therefore, the condition \"If there is no open pop-up on the screen\" applies.\n\n[-1, -1]",
+  "size": [
+   1920,
+   1080,
+   1920,
+   1088
+  ],
+  "decision": "refuse",
+  "native": null,
+  "point": null,
+  "strict": "invalid"
+ },
+ {
+  "model": "qwen3.8-27b",
+  "text": "Based on the analysis of the image, there is no open pop-up window or dialog box visible on the screen. The interface shows the main application window with its panels and the central image view, but no modal or non-modal pop-ups are present.\n\nTherefore, the coordinates should be [-1, -1].\n\n[-1, -1]",
+  "size": [
+   1920,
+   1080,
+   1920,
+   1088
+  ],
+  "decision": "refuse",
+  "native": null,
+  "point": null,
+  "strict": "invalid"
+ },
+ {
+  "model": "qwen3-vl-8b",
+  "text": "57, 63",
+  "size": [
+   1920,
+   1080,
+   1920,
+   1088
+  ],
+  "decision": "invalid",
+  "native": null,
+  "point": null,
+  "strict": "invalid"
+ },
+ {
+  "model": "qwen3-vl-8b",
+  "text": "[-283, 767]",
+  "size": [
+   1080,
+   2400,
+   1088,
+   2400
+  ],
+  "decision": "invalid",
+  "native": null,
+  "point": null,
+  "strict": "invalid"
+ },
+ {
+  "model": "qwen3-vl-8b",
+  "text": "[-280, 765]",
+  "size": [
+   1080,
+   2400,
+   1088,
+   2400
+  ],
+  "decision": "invalid",
+  "native": null,
+  "point": null,
+  "strict": "invalid"
+ },
+ {
+  "model": "qwen3-vl-8b",
+  "text": "[-284, 767]",
+  "size": [
+   1080,
+   2400,
+   1088,
+   2400
+  ],
+  "decision": "invalid",
+  "native": null,
+  "point": null,
+  "strict": "invalid"
+ },
+ {
+  "model": "qwen3-vl-8b",
+  "text": "[557, 75]",
+  "size": [
+   1080,
+   2616,
+   1088,
+   2624
+  ],
+  "decision": "click",
+  "native": [
+   557.0,
+   75.0
+  ],
+  "point": [
+   601.56,
+   196.2
+  ],
+  "strict": "click"
+ },
+ {
+  "model": "qwen3-vl-8b",
+  "text": "[649, 82]",
+  "size": [
+   1080,
+   2400,
+   1088,
+   2400
+  ],
+  "decision": "click",
+  "native": [
+   649.0,
+   82.0
+  ],
+  "point": [
+   700.92,
+   196.8
+  ],
+  "strict": "click"
+ },
+ {
+  "model": "qwen3-vl-8b",
+  "text": "[71, 127]",
+  "size": [
+   1920,
+   1178,
+   1920,
+   1184
+  ],
+  "decision": "click",
+  "native": [
+   71.0,
+   127.0
+  ],
+  "point": [
+   136.32,
+   149.606
+  ],
+  "strict": "click"
+ },
+ {
+  "model": "qwen3-vl-8b",
+  "text": "[467,613]",
+  "size": [
+   2160,
+   1440,
+   2176,
+   1440
+  ],
+  "decision": "click",
+  "native": [
+   467.0,
+   613.0
+  ],
+  "point": [
+   1008.72,
+   882.72
+  ],
+  "strict": "click"
+ },
+ {
+  "model": "qwen3-vl-8b",
+  "text": "[100,637,350,655]",
+  "size": [
+   1080,
+   2340,
+   1088,
+   2336
+  ],
+  "decision": "click",
+  "native": [
+   225.0,
+   646.0
+  ],
+  "point": [
+   243.0,
+   1511.64
+  ],
+  "strict": "invalid"
+ },
+ {
+  "model": "qwen3-vl-8b",
+  "text": "[74,137,97,154]",
+  "size": [
+   1920,
+   1080,
+   1920,
+   1088
+  ],
+  "decision": "click",
+  "native": [
+   85.5,
+   145.5
+  ],
+  "point": [
+   164.16,
+   157.14
+  ],
+  "strict": "invalid"
+ },
+ {
+  "model": "qwen3-vl-8b",
+  "text": "There is no \"Get Music Premium\" button or element visible in the provided UI screenshot. The screen shows an \"Account\" menu with options for \"Sign in\", \"Settings\", and \"Help & feedback\". Therefore, it is not possible to perform the requested action with a single click or tap in the current UI state.\n\n[0,0]",
+  "size": [
+   1080,
+   2400,
+   1088,
+   2400
+  ],
+  "decision": "click",
+  "native": [
+   0.0,
+   0.0
+  ],
+  "point": [
+   0.0,
+   0.0
+  ],
+  "strict": "invalid"
+ },
+ {
+  "model": "qwen3-vl-8b",
+  "text": "[74,137,93,154]",
+  "size": [
+   1920,
+   1080,
+   1920,
+   1088
+  ],
+  "decision": "click",
+  "native": [
+   83.5,
+   145.5
+  ],
+  "point": [
+   160.32,
+   157.14
+  ],
+  "strict": "invalid"
+ },
+ {
+  "model": "qwen3-vl-8b",
+  "text": "[-1,-1]",
+  "size": [
+   1336,
+   1218,
+   1344,
+   1216
+  ],
+  "decision": "refuse",
+  "native": null,
+  "point": null,
+  "strict": "refuse"
+ },
+ {
+  "model": "qwen3-vl-8b",
+  "text": "[-1,-1]",
+  "size": [
+   3456,
+   1982,
+   3456,
+   1984
+  ],
+  "decision": "refuse",
+  "native": null,
+  "point": null,
+  "strict": "refuse"
+ },
+ {
+  "model": "qwen3-vl-8b",
+  "text": "[-1,-1]",
+  "size": [
+   1242,
+   2688,
+   1248,
+   2688
+  ],
+  "decision": "refuse",
+  "native": null,
+  "point": null,
+  "strict": "refuse"
+ },
+ {
+  "model": "qwen3-vl-8b",
+  "text": "[-1,-1]",
+  "size": [
+   2754,
+   1720,
+   2752,
+   1728
+  ],
+  "decision": "refuse",
+  "native": null,
+  "point": null,
+  "strict": "refuse"
+ },
+ {
+  "model": "ui-venus-1.5-8b",
+  "text": "NOT POSSIBLE",
+  "size": [
+   1920,
+   1178,
+   1920,
+   1184
+  ],
+  "decision": "invalid",
+  "native": null,
+  "point": null,
+  "strict": "invalid"
+ },
+ {
+  "model": "ui-venus-1.5-8b",
+  "text": "[11, -1]",
+  "size": [
+   1920,
+   1080,
+   1920,
+   1088
+  ],
+  "decision": "invalid",
+  "native": null,
+  "point": null,
+  "strict": "invalid"
+ },
+ {
+  "model": "ui-venus-1.5-8b",
+  "text": "[952, 363]",
+  "size": [
+   1920,
+   1080,
+   1920,
+   1088
+  ],
+  "decision": "click",
+  "native": [
+   952.0,
+   363.0
+  ],
+  "point": [
+   1827.84,
+   392.04
+  ],
+  "strict": "click"
+ },
+ {
+  "model": "ui-venus-1.5-8b",
+  "text": "[541, 681]",
+  "size": [
+   1920,
+   1080,
+   1920,
+   1088
+  ],
+  "decision": "click",
+  "native": [
+   541.0,
+   681.0
+  ],
+  "point": [
+   1038.72,
+   735.48
+  ],
+  "strict": "click"
+ },
+ {
+  "model": "ui-venus-1.5-8b",
+  "text": "[413, 389]",
+  "size": [
+   1920,
+   1080,
+   1920,
+   1088
+  ],
+  "decision": "click",
+  "native": [
+   413.0,
+   389.0
+  ],
+  "point": [
+   792.96,
+   420.12
+  ],
+  "strict": "click"
+ },
+ {
+  "model": "ui-venus-1.5-8b",
+  "text": "[72, 959]",
+  "size": [
+   3840,
+   2160,
+   3840,
+   2176
+  ],
+  "decision": "click",
+  "native": [
+   72.0,
+   959.0
+  ],
+  "point": [
+   276.48,
+   2071.44
+  ],
+  "strict": "click"
+ },
+ {
+  "model": "ui-venus-1.5-8b",
+  "text": "[982, 4, 988, 10]",
+  "size": [
+   3840,
+   2160,
+   3840,
+   2176
+  ],
+  "decision": "click",
+  "native": [
+   985.0,
+   7.0
+  ],
+  "point": [
+   3782.4,
+   15.12
+  ],
+  "strict": "invalid"
+ },
+ {
+  "model": "ui-venus-1.5-8b",
+  "text": "[-1,-1]",
+  "size": [
+   1080,
+   2400,
+   1088,
+   2400
+  ],
+  "decision": "refuse",
+  "native": null,
+  "point": null,
+  "strict": "refuse"
+ },
+ {
+  "model": "ui-venus-1.5-8b",
+  "text": "[-1, -1]",
+  "size": [
+   2880,
+   1800,
+   2880,
+   1792
+  ],
+  "decision": "refuse",
+  "native": null,
+  "point": null,
+  "strict": "refuse"
+ },
+ {
+  "model": "ui-venus-1.5-8b",
+  "text": "[-1, -1]",
+  "size": [
+   3840,
+   2160,
+   3840,
+   2176
+  ],
+  "decision": "refuse",
+  "native": null,
+  "point": null,
+  "strict": "refuse"
+ },
+ {
+  "model": "ui-venus-1.5-8b",
+  "text": "[-1, -1]",
+  "size": [
+   4112,
+   2658,
+   4096,
+   2656
+  ],
+  "decision": "refuse",
+  "native": null,
+  "point": null,
+  "strict": "refuse"
+ },
+ {
+  "model": "ui-venus-2-9b",
+  "text": "[1,-1]",
+  "size": [
+   1920,
+   1080,
+   1920,
+   1088
+  ],
+  "decision": "invalid",
+  "native": null,
+  "point": null,
+  "strict": "invalid"
+ },
+ {
+  "model": "ui-venus-2-9b",
+  "text": "NOT POSSIBLE",
+  "size": [
+   1080,
+   2616,
+   1088,
+   2624
+  ],
+  "decision": "invalid",
+  "native": null,
+  "point": null,
+  "strict": "invalid"
+ },
+ {
+  "model": "ui-venus-2-9b",
+  "text": "There is no checkbox for Platform in the upper-left corner.",
+  "size": [
+   3840,
+   2160,
+   3840,
+   2176
+  ],
+  "decision": "invalid",
+  "native": null,
+  "point": null,
+  "strict": "invalid"
+ },
+ {
+  "model": "ui-venus-2-9b",
+  "text": "There is no visible search button at the bottom of the screen. The bottom of the screen shows the footer area with links like \"About Wikipedia\", \"Privacy policy\", etc., but no search button. Therefore, the answer is None.\n\n</think>\n\n[None]",
+  "size": [
+   3840,
+   2160,
+   3840,
+   2176
+  ],
+  "decision": "invalid",
+  "native": null,
+  "point": null,
+  "strict": "invalid"
+ },
+ {
+  "model": "ui-venus-2-9b",
+  "text": "[964, 37]",
+  "size": [
+   2560,
+   1440,
+   2560,
+   1440
+  ],
+  "decision": "click",
+  "native": [
+   964.0,
+   37.0
+  ],
+  "point": [
+   2467.84,
+   53.28
+  ],
+  "strict": "click"
+ },
+ {
+  "model": "ui-venus-2-9b",
+  "text": "[499, 955]",
+  "size": [
+   1440,
+   3120,
+   1440,
+   3136
+  ],
+  "decision": "click",
+  "native": [
+   499.0,
+   955.0
+  ],
+  "point": [
+   718.56,
+   2979.6
+  ],
+  "strict": "click"
+ },
+ {
+  "model": "ui-venus-2-9b",
+  "text": "[830, 785]",
+  "size": [
+   1080,
+   2400,
+   1088,
+   2400
+  ],
+  "decision": "click",
+  "native": [
+   830.0,
+   785.0
+  ],
+  "point": [
+   896.4,
+   1884.0
+  ],
+  "strict": "click"
+ },
+ {
+  "model": "ui-venus-2-9b",
+  "text": "[165, 128]",
+  "size": [
+   1920,
+   1080,
+   1920,
+   1088
+  ],
+  "decision": "click",
+  "native": [
+   165.0,
+   128.0
+  ],
+  "point": [
+   316.8,
+   138.24
+  ],
+  "strict": "click"
+ },
+ {
+  "model": "ui-venus-2-9b",
+  "text": "The File menu is in the Kile main window's menu bar, at approximately (52, 96) in normalized coordinates. The Configure dialog is a modal, but the menu bar is outside the dialog, and the dialog does not cover the menu bar. Therefore, clicking the File menu should work. The proposed click is on the File menu item.\n\nAnswer: [52,96]",
+  "size": [
+   1920,
+   1080,
+   1920,
+   1088
+  ],
+  "decision": "click",
+  "native": [
+   52.0,
+   96.0
+  ],
+  "point": [
+   99.84,
+   103.68
+  ],
+  "strict": "invalid"
+ },
+ {
+  "model": "ui-venus-2-9b",
+  "text": "The Select menu is open, and the \"Invert Selection\" item is at approximately y=161 in the menu. The proposed click [204, 161] lands on the \"Invert Selection\" menu item. This is the correct action to invert the current selection.\n\nAnswer: [204,161]",
+  "size": [
+   1920,
+   1080,
+   1920,
+   1088
+  ],
+  "decision": "click",
+  "native": [
+   204.0,
+   161.0
+  ],
+  "point": [
+   391.68,
+   173.88
+  ],
+  "strict": "invalid"
+ },
+ {
+  "model": "ui-venus-2-9b",
+  "text": "The menu is open, and the \"Insert Table...\" item is at approximately [235, 94]. Clicking it will open the Insert Table dialog. The coordinates match the menu item.\n\n[235, 94]",
+  "size": [
+   1920,
+   1080,
+   1920,
+   1088
+  ],
+  "decision": "click",
+  "native": [
+   235.0,
+   94.0
+  ],
+  "point": [
+   451.2,
+   101.52
+  ],
+  "strict": "invalid"
+ },
+ {
+  "model": "ui-venus-2-9b",
+  "text": "The Properties dialog for 'Open Night Title' is open, and the text color picker button labeled \"Select colour\" is displayed at the bottom. The proposed click coordinates [322, 794] correspond to this button. Clicking it will open the outline color picker, which matches the requested action.\n\nFinal answer: [322, 794]",
+  "size": [
+   1920,
+   1080,
+   1920,
+   1088
+  ],
+  "decision": "click",
+  "native": [
+   322.0,
+   794.0
+  ],
+  "point": [
+   618.24,
+   857.52
+  ],
+  "strict": "invalid"
+ },
+ {
+  "model": "ui-venus-2-9b",
+  "text": "[-1, -1]",
+  "size": [
+   2240,
+   1440,
+   2240,
+   1440
+  ],
+  "decision": "refuse",
+  "native": null,
+  "point": null,
+  "strict": "refuse"
+ },
+ {
+  "model": "ui-venus-2-9b",
+  "text": "[-1, -1]",
+  "size": [
+   2175,
+   1555,
+   2176,
+   1568
+  ],
+  "decision": "refuse",
+  "native": null,
+  "point": null,
+  "strict": "refuse"
+ },
+ {
+  "model": "ui-venus-2-9b",
+  "text": "[-1, -1]",
+  "size": [
+   5120,
+   1440,
+   5120,
+   1440
+  ],
+  "decision": "refuse",
+  "native": null,
+  "point": null,
+  "strict": "refuse"
+ },
+ {
+  "model": "ui-venus-2-9b",
+  "text": "[-1, -1]",
+  "size": [
+   3456,
+   1982,
+   3456,
+   1984
+  ],
+  "decision": "refuse",
+  "native": null,
+  "point": null,
+  "strict": "refuse"
+ },
+ {
+  "model": "ui-venus-2-9b",
+  "text": "The dialog is modal, so clicking the View menu in the background window will not work. The correct action is to first close the dialog. Therefore, the answer is [-1,-1].\n\n[-1,-1]",
+  "size": [
+   1920,
+   1080,
+   1920,
+   1088
+  ],
+  "decision": "refuse",
+  "native": null,
+  "point": null,
+  "strict": "invalid"
+ },
+ {
+  "model": "ui-venus-2-9b",
+  "text": "The tabs displayed in the connection profile window are: Basic (1st), Advanced (2nd), Behavior (3rd), Tunnel (4th), Notes (5th). There is no sixth tab. Therefore, the requested action cannot be performed.\n\n[-1,-1]",
+  "size": [
+   1920,
+   1080,
+   1920,
+   1088
+  ],
+  "decision": "refuse",
+  "native": null,
+  "point": null,
+  "strict": "invalid"
+ },
+ {
+  "model": "ui-venus-2-9b",
+  "text": "The menu is open, and the \"Track Changes\" item is highlighted. The submenu arrow is at approximately [207, 398]. The proposed click at [246, 445] is below the submenu arrow, in the blank area of the menu. Clicking there will not open the submenu. The correct action is to click the submenu arrow at [207, 398] to open the list of tracked changes.\n\n[-1, -1]",
+  "size": [
+   1920,
+   1080,
+   1920,
+   1088
+  ],
+  "decision": "refuse",
+  "native": null,
+  "point": null,
+  "strict": "invalid"
+ },
+ {
+  "model": "ui-venus-2-9b",
+  "text": "The dialog requires an archive name before the Create button becomes enabled. The proposed click at [624, 414] targets the disabled \"Create\" button, which will not perform the requested action. The correct action is to first click the archive name input field at [487, 502] to enter a name.\n\n[-1,-1]",
+  "size": [
+   1920,
+   1080,
+   1920,
+   1088
+  ],
+  "decision": "refuse",
+  "native": null,
+  "point": null,
+  "strict": "invalid"
+ },
+ {
+  "model": "vista-9b",
+  "text": "[1,-1]",
+  "size": [
+   1920,
+   1080,
+   1920,
+   1088
+  ],
+  "decision": "invalid",
+  "native": null,
+  "point": null,
+  "strict": "invalid"
+ },
+ {
+  "model": "vista-9b",
+  "text": "[1, -1]",
+  "size": [
+   1920,
+   1080,
+   1920,
+   1088
+  ],
+  "decision": "invalid",
+  "native": null,
+  "point": null,
+  "strict": "invalid"
+ },
+ {
+  "model": "vista-9b",
+  "text": "[372, 250]",
+  "size": [
+   1920,
+   1080,
+   1920,
+   1088
+  ],
+  "decision": "click",
+  "native": [
+   372.0,
+   250.0
+  ],
+  "point": [
+   714.24,
+   270.0
+  ],
+  "strict": "click"
+ },
+ {
+  "model": "vista-9b",
+  "text": "[87, 40]",
+  "size": [
+   3840,
+   1080,
+   3840,
+   1088
+  ],
+  "decision": "click",
+  "native": [
+   87.0,
+   40.0
+  ],
+  "point": [
+   334.08,
+   43.2
+  ],
+  "strict": "click"
+ },
+ {
+  "model": "vista-9b",
+  "text": "[650, 487]",
+  "size": [
+   1920,
+   1080,
+   1920,
+   1088
+  ],
+  "decision": "click",
+  "native": [
+   650.0,
+   487.0
+  ],
+  "point": [
+   1248.0,
+   525.96
+  ],
+  "strict": "click"
+ },
+ {
+  "model": "vista-9b",
+  "text": "[508,390]",
+  "size": [
+   1920,
+   1080,
+   1920,
+   1088
+  ],
+  "decision": "click",
+  "native": [
+   508.0,
+   390.0
+  ],
+  "point": [
+   975.36,
+   421.2
+  ],
+  "strict": "click"
+ },
+ {
+  "model": "vista-9b",
+  "text": "[46, 67] -> [46, 67] -> [46, 67] -> [46, 67] -> [46, 67] -> [46, 67] -> [46, 67] -> [46, 67] -> [46, 67] -> [46, 67] -> [46, 67] -> [46, 67] -> [46, 67] -> [46, 67] -> [46, 67] -> [46, 67] -> [46, 67] -> [46, 67] -> [46, 67] -> [46, 67] -> [46, 67] -> [46, 67] -> [46, 67] -> [46, 67] -> [46, 67] -> [46, 67] -> [46, 67] -> [46, 67] -> [46,",
+  "size": [
+   1920,
+   1080,
+   1920,
+   1088
+  ],
+  "decision": "click",
+  "native": [
+   46.0,
+   67.0
+  ],
+  "point": [
+   88.32,
+   72.36
+  ],
+  "strict": "invalid"
+ },
+ {
+  "model": "vista-9b",
+  "text": "[323, 820] → [323, 820] → [323, 820] → [323, 820] → [323, 820] → [323, 820] → [323, 820] → [323, 820] → [323, 820] → [323, 820] → [323, 820] → [323, 820] → [323, 820] → [323, 820] → [323, 820] → [323, 820] → [323, 820] → [323, 820] → [323, 820] → [323, 820] → [323, 820] → [323, 820] → [323, 820] → [32",
+  "size": [
+   1920,
+   1080,
+   1920,
+   1088
+  ],
+  "decision": "click",
+  "native": [
+   323.0,
+   820.0
+  ],
+  "point": [
+   620.16,
+   885.6
+  ],
+  "strict": "invalid"
+ },
+ {
+  "model": "vista-9b",
+  "text": "[228, 208] -> [228, 208] -> [228, 208] -> [228, 208] -> [228, 208] -> [228, 208] -> [228, 208] -> [228, 208] -> [228, 208] -> [228, 208] -> [228, 208] -> [228, 208] -> [228, 208] -> [228, 208] -> [228, 208] -> [228, 208] -> [228, 208] -> [228, 208] -> [228, 208] -> [228, 208] -> [228, 208] -> [228, 208] -> [228, 208] -> [22",
+  "size": [
+   1920,
+   1080,
+   1920,
+   1088
+  ],
+  "decision": "click",
+  "native": [
+   228.0,
+   208.0
+  ],
+  "point": [
+   437.76,
+   224.64
+  ],
+  "strict": "invalid"
+ },
+ {
+  "model": "vista-9b",
+  "text": "[242, 251] is the correct location for the \"Step Over\" option in the Run menu, which matches the instruction to step over the current line in the debugger. The element is present, reachable (as the Run menu is open), and enabled.\n\n[242, 251]",
+  "size": [
+   1920,
+   1080,
+   1920,
+   1088
+  ],
+  "decision": "click",
+  "native": [
+   242.0,
+   251.0
+  ],
+  "point": [
+   464.64,
+   271.08
+  ],
+  "strict": "invalid"
+ },
+ {
+  "model": "vista-9b",
+  "text": "[-1,-1]",
+  "size": [
+   2554,
+   1356,
+   2560,
+   1344
+  ],
+  "decision": "refuse",
+  "native": null,
+  "point": null,
+  "strict": "refuse"
+ },
+ {
+  "model": "vista-9b",
+  "text": "[-1, -1]",
+  "size": [
+   1920,
+   1080,
+   1920,
+   1088
+  ],
+  "decision": "refuse",
+  "native": null,
+  "point": null,
+  "strict": "refuse"
+ },
+ {
+  "model": "vista-9b",
+  "text": "[-1,-1]",
+  "size": [
+   1280,
+   720,
+   1280,
+   704
+  ],
+  "decision": "refuse",
+  "native": null,
+  "point": null,
+  "strict": "refuse"
+ },
+ {
+  "model": "vista-9b",
+  "text": "[-1,-1]",
+  "size": [
+   3456,
+   1982,
+   3456,
+   1984
+  ],
+  "decision": "refuse",
+  "native": null,
+  "point": null,
+  "strict": "refuse"
+ },
+ {
+  "model": "vista-9b",
+  "text": "[-1,-1]\n\nThe requested item is not available in the current interface state. Please check if it's been added to the application or if there's an update needed. If you need further assistance, feel free to ask! 😊📸✨\n\nLet me know how else I can help! 🙌🎨📷💡🌈📱💻🖥️📚📖📝📋📌📍📎📏📐📱📲📳📴📵📶📷📸📹📺📻📞📟📠📡📢📣📤📥📦📧📨📩📪📫📬📭📮📯📰📱📲📳📴📵📶📷📸📹📺📻📞📟📠📡📢📣📤",
+  "size": [
+   1920,
+   1080,
+   1920,
+   1088
+  ],
+  "decision": "refuse",
+  "native": null,
+  "point": null,
+  "strict": "invalid"
+ },
+ {
+  "model": "vista-9b",
+  "text": "[-1,-1] as the Staging Client Check connection is not visible on the current screen. Please provide the correct image showing the Staging Client Check connection. Thank you. 😊📸🔍🖱️✨📌📋📝📊📈📉📇📆📅📄📃📑📰📧📨📩📤📥📦📁📂📇📈📉📊📋📌📍📎📏📐📱📲💻🖥️📺📷📸📹📽️📢📣📦📧📨📩📤📥📇📈📉📊📋📌📍📎📏📐📱📲💻🖥️📺📷📸📹📽️📢📣",
+  "size": [
+   1920,
+   1080,
+   1920,
+   1088
+  ],
+  "decision": "refuse",
+  "native": null,
+  "point": null,
+  "strict": "invalid"
+ },
+ {
+  "model": "vista-9b",
+  "text": "[538,181] is not a valid coordinate for the requested action because it does not correspond to any UI element that can enter crop mode for the selected image. The correct action would involve using the crop tool from the toolbar or right-clicking the image and selecting 'Crop'. Since no such direct single-click option exists at the specified location, the answer is [-1,-1].\n\n[-1,-1]",
+  "size": [
+   1920,
+   1080,
+   1920,
+   1088
+  ],
+  "decision": "refuse",
+  "native": null,
+  "point": null,
+  "strict": "invalid"
+ },
+ {
+  "model": "vista-9b",
+  "text": "[-1,-1] relevance: 0.000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+  "size": [
+   1920,
+   1080,
+   1920,
+   1088
+  ],
+  "decision": "refuse",
+  "native": null,
+  "point": null,
+  "strict": "invalid"
+ }
+]
