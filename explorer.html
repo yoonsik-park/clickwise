@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>ClickWise Dataset Explorer</title>
+  <meta name="description" content="Explore representative ClickWise GUI grounding examples across Actionable, Missing, Blocked, and Disabled states on Ubuntu and Android.">
+  <meta property="og:title" content="ClickWise Dataset Explorer">
+  <meta property="og:description" content="Browse Ubuntu and Android GUI grounding examples across Actionable, Missing, Blocked, and Disabled states.">
+  <meta property="og:url" content="https://yoonsik-park.github.io/clickwise/explorer.html">
+  <meta property="og:image" content="https://yoonsik-park.github.io/clickwise/assets/figures/og_card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:image" content="https://yoonsik-park.github.io/clickwise/assets/figures/og_card.png">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" href="assets/logo/favicon.png">
+  <link rel="preload" href="assets/fonts/GoogleSans-Regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/GoogleSans-Medium.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/GoogleSans-Bold.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/style.css?v=62">
+</head>
+<body data-page="explorer">
+
+<header class="exp-topbar">
+  <div class="wrap explorer-wrap exp-topbar-inner">
+    <div class="exp-crumb">
+      <a class="exp-brand" href="index.html">
+        <img src="assets/logo/clickwise_icon.png" alt="" width="30" height="30" decoding="async">
+        <span class="brand-word"><span class="bw-click">Click</span><span class="bw-wise">Wise</span></span>
+      </a>
+      <span class="exp-sep">/</span>
+      <span class="exp-sub">Dataset explorer</span>
+    </div>
+    <div class="exp-nav-actions">
+      <a class="btn small" href="index.html">&larr; Project page</a>
+      <a class="pill-cta small" href="https://huggingface.co/datasets/yoonsik-park/clickwise" target="_blank" rel="noopener">Download dataset</a>
+    </div>
+  </div>
+</header>
+
+<main class="explorer-main">
+  <div class="wrap explorer-wrap">
+    <div class="explorer-header">
+      <h1>Dataset explorer</h1>
+      <p>
+        Forty test samples, ten per split. Select a card for the full screenshot and its boxes.
+      </p>
+    </div>
+
+    <div class="explorer-bar">
+      <div class="pill-group" id="exp-group-tabs" role="tablist" aria-label="Filter by state"></div>
+      <div class="explorer-right">
+        <div class="pill-group" id="exp-plat-tabs" role="tablist" aria-label="Filter by platform"></div>
+        <input type="search" id="exp-search" class="search-input" placeholder="Filter app or instruction&hellip;" aria-label="Filter examples">
+        <label class="toggle-check">
+          <input type="checkbox" id="exp-boxes" checked>
+          <span>Show boxes</span>
+        </label>
+      </div>
+    </div>
+
+    <div class="legend-strip">
+      <span><i class="sw target" aria-hidden="true"></i>Target box</span>
+      <span><i class="sw blocker" aria-hidden="true"></i>Blocking dialog</span>
+      <span><i class="sw fix" aria-hidden="true"></i>Recovery target</span>
+      <span class="legend-count" id="exp-count"></span>
+    </div>
+
+    <div class="exp-grid" id="exp-grid"></div>
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="wrap explorer-wrap footer-inner">
+    <a class="footer-brand" href="index.html">
+      <img src="assets/logo/clickwise_icon.png" alt="" width="24" height="24" loading="lazy" decoding="async">
+      <span class="brand-word"><span class="bw-click">Click</span><span class="bw-wise">Wise</span></span>
+    </a>
+    <div class="footer-links">
+      <a href="index.html">Project page</a>
+      <a href="https://github.com/yoonsik-park/clickwise" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://huggingface.co/datasets/yoonsik-park/clickwise" target="_blank" rel="noopener">Hugging Face</a>
+      <a href="mailto:joonhyp@khu.ac.kr">Contact</a>
+    </div>
+  </div>
+</footer>
+
+<div class="modal-backdrop" id="modal" hidden aria-modal="true" role="dialog" aria-labelledby="modal-pos">
+  <div class="modal-dialog" tabindex="-1">
+    <div class="modal-bar">
+      <div class="modal-bar-left">
+        <button type="button" class="btn small" id="modal-prev" title="Previous (Left arrow)">&larr; Prev</button>
+        <button type="button" class="btn small" id="modal-next" title="Next (Right arrow)">Next &rarr;</button>
+        <span class="modal-pos" id="modal-pos"></span>
+      </div>
+      <div class="modal-bar-right">
+        <label class="toggle-check">
+          <input type="checkbox" id="modal-boxes" checked>
+          <span>Show boxes</span>
+        </label>
+        <button type="button" class="btn small" id="modal-copy-img">Copy image</button>
+        <button type="button" class="btn small" id="modal-copy-prompt">Copy prompt</button>
+        <button type="button" class="btn small primary-outline" id="modal-close" title="Close (Esc)">Close &times;</button>
+      </div>
+    </div>
+    <div class="modal-body" id="modal-body"></div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="data/data.js?v=62" defer></script>
+<script src="assets/app.js?v=62" defer></script>
+</body>
+</html>

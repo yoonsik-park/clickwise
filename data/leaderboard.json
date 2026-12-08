@@ -1,0 +1,1094 @@
+{
+  "benchmark": "ClickWise",
+  "test_samples": 3473,
+  "methods": [
+    {
+      "key": "vanilla",
+      "label": "Vanilla grounding"
+    },
+    {
+      "key": "cond",
+      "label": "Grounding + cond."
+    },
+    {
+      "key": "rtg",
+      "label": "Reason-then-Ground"
+    },
+    {
+      "key": "gtr",
+      "label": "Ground-then-Reground"
+    },
+    {
+      "key": "ground_then_judge",
+      "label": "Ground-then-Judge"
+    }
+  ],
+  "models": [
+    {
+      "name": "Claude Haiku 5.5",
+      "group": "Proprietary",
+      "backbone": null,
+      "in_main_mean": true,
+      "methods": {
+        "vanilla": {
+          "click": 97.8,
+          "m": 89.2,
+          "b": 12.9,
+          "d": 50.9,
+          "avg": 51.0,
+          "overall": 74.4
+        },
+        "cond": {
+          "click": 98.3,
+          "m": 84.7,
+          "b": 62.7,
+          "d": 78.7,
+          "avg": 75.4,
+          "overall": 86.8
+        },
+        "rtg": {
+          "click": 97.5,
+          "m": 88.6,
+          "b": 99.1,
+          "d": 86.9,
+          "avg": 91.5,
+          "overall": 94.5
+        },
+        "gtr": {
+          "click": 98.2,
+          "m": 75.7,
+          "b": 87.0,
+          "d": 85.6,
+          "avg": 82.8,
+          "overall": 90.5
+        },
+        "delta": {
+          "click": -1.1,
+          "avg": 39.0,
+          "overall": 18.9
+        },
+        "ground_then_judge": {
+          "click": 96.7,
+          "m": 84.1,
+          "b": 94.6,
+          "d": 91.3,
+          "avg": 90.0,
+          "overall": 93.3
+        }
+      },
+      "refusal_trained": false
+    },
+    {
+      "name": "Claude Opus 5.5",
+      "group": "Proprietary",
+      "backbone": null,
+      "in_main_mean": true,
+      "methods": {
+        "vanilla": {
+          "click": 98.8,
+          "m": 88.2,
+          "b": 54.7,
+          "d": 65.0,
+          "avg": 69.3,
+          "overall": 84.1
+        },
+        "cond": {
+          "click": 99.3,
+          "m": 94.5,
+          "b": 99.0,
+          "d": 95.8,
+          "avg": 96.4,
+          "overall": 97.9
+        },
+        "rtg": {
+          "click": 99.1,
+          "m": 97.0,
+          "b": 99.3,
+          "d": 97.5,
+          "avg": 98.0,
+          "overall": 98.5
+        },
+        "gtr": {
+          "click": 99.2,
+          "m": 81.9,
+          "b": 94.3,
+          "d": 93.7,
+          "avg": 90.0,
+          "overall": 94.6
+        },
+        "delta": {
+          "click": -0.1,
+          "avg": 28.0,
+          "overall": 13.9
+        },
+        "ground_then_judge": {
+          "click": 98.7,
+          "m": 95.0,
+          "b": 99.3,
+          "d": 97.5,
+          "avg": 97.3,
+          "overall": 98.0
+        }
+      },
+      "refusal_trained": false
+    },
+    {
+      "name": "GPT-6.1 Sol",
+      "group": "Proprietary",
+      "backbone": null,
+      "in_main_mean": true,
+      "methods": {
+        "vanilla": {
+          "click": 99.1,
+          "m": 73.4,
+          "b": 99.3,
+          "d": 86.1,
+          "avg": 86.3,
+          "overall": 92.7
+        },
+        "cond": {
+          "click": 99.1,
+          "m": 77.6,
+          "b": 99.6,
+          "d": 98.6,
+          "avg": 92.0,
+          "overall": 95.5
+        },
+        "rtg": {
+          "click": 98.8,
+          "m": 87.0,
+          "b": 99.9,
+          "d": 99.0,
+          "avg": 95.3,
+          "overall": 97.1
+        },
+        "gtr": {
+          "click": 99.2,
+          "m": 79.4,
+          "b": 99.6,
+          "d": 98.4,
+          "avg": 92.4,
+          "overall": 95.8
+        },
+        "delta": {
+          "click": -0.5,
+          "avg": 9.5,
+          "overall": 4.5
+        },
+        "ground_then_judge": {
+          "click": 98.6,
+          "m": 89.2,
+          "b": 99.2,
+          "d": 98.9,
+          "avg": 95.8,
+          "overall": 97.2
+        }
+      },
+      "refusal_trained": false
+    },
+    {
+      "name": "Qwen2.5-VL-7B",
+      "group": "General-purpose",
+      "backbone": null,
+      "in_main_mean": true,
+      "methods": {
+        "vanilla": {
+          "click": 66.9,
+          "m": 72.1,
+          "b": 11.9,
+          "d": 10.6,
+          "avg": 31.5,
+          "overall": 49.2
+        },
+        "cond": {
+          "click": 69.4,
+          "m": 66.4,
+          "b": 11.2,
+          "d": 8.2,
+          "avg": 28.6,
+          "overall": 49.0
+        },
+        "rtg": {
+          "click": 65.1,
+          "m": 70.4,
+          "b": 23.6,
+          "d": 15.1,
+          "avg": 36.4,
+          "overall": 50.7
+        },
+        "gtr": {
+          "click": 57.9,
+          "m": 80.5,
+          "b": 46.9,
+          "d": 36.1,
+          "avg": 54.5,
+          "overall": 56.2
+        },
+        "delta": {
+          "click": -10.7,
+          "avg": 38.2,
+          "overall": 13.8
+        },
+        "ground_then_judge": {
+          "click": 56.2,
+          "m": 85.9,
+          "b": 78.4,
+          "d": 44.7,
+          "avg": 69.7,
+          "overall": 63.0
+        }
+      },
+      "refusal_trained": false
+    },
+    {
+      "name": "Qwen3-VL-8B",
+      "group": "General-purpose",
+      "backbone": null,
+      "in_main_mean": true,
+      "methods": {
+        "vanilla": {
+          "click": 85.6,
+          "m": 81.7,
+          "b": 13.3,
+          "d": 12.8,
+          "avg": 35.9,
+          "overall": 60.8
+        },
+        "cond": {
+          "click": 87.1,
+          "m": 76.4,
+          "b": 19.1,
+          "d": 9.3,
+          "avg": 34.9,
+          "overall": 61.0
+        },
+        "rtg": {
+          "click": 80.9,
+          "m": 80.1,
+          "b": 22.3,
+          "d": 26.4,
+          "avg": 42.9,
+          "overall": 61.9
+        },
+        "gtr": {
+          "click": 88.0,
+          "m": 69.8,
+          "b": 32.7,
+          "d": 14.3,
+          "avg": 38.9,
+          "overall": 63.5
+        },
+        "delta": {
+          "click": -0.3,
+          "avg": 31.0,
+          "overall": 15.3
+        },
+        "ground_then_judge": {
+          "click": 85.3,
+          "m": 80.8,
+          "b": 94.3,
+          "d": 25.7,
+          "avg": 66.9,
+          "overall": 76.1
+        }
+      },
+      "refusal_trained": false
+    },
+    {
+      "name": "InternVL3.5-8B",
+      "group": "General-purpose",
+      "backbone": null,
+      "in_main_mean": true,
+      "methods": {
+        "vanilla": {
+          "click": 79.4,
+          "m": 3.0,
+          "b": 0.0,
+          "d": 0.1,
+          "avg": 1.0,
+          "overall": 40.2
+        },
+        "cond": {
+          "click": 79.0,
+          "m": 9.0,
+          "b": 0.7,
+          "d": 0.5,
+          "avg": 3.4,
+          "overall": 41.2
+        },
+        "rtg": {
+          "click": 79.5,
+          "m": 0.2,
+          "b": 0.2,
+          "d": 0.6,
+          "avg": 0.4,
+          "overall": 39.9
+        },
+        "gtr": {
+          "click": 75.7,
+          "m": 4.3,
+          "b": 0.0,
+          "d": 0.2,
+          "avg": 1.5,
+          "overall": 38.6
+        },
+        "delta": {
+          "click": -4.2,
+          "avg": 43.8,
+          "overall": 19.8
+        },
+        "ground_then_judge": {
+          "click": 75.2,
+          "m": 64.4,
+          "b": 52.8,
+          "d": 17.2,
+          "avg": 44.8,
+          "overall": 60.0
+        }
+      },
+      "refusal_trained": false
+    },
+    {
+      "name": "Qwen3.5-9B",
+      "group": "General-purpose",
+      "backbone": null,
+      "in_main_mean": true,
+      "methods": {
+        "vanilla": {
+          "click": 91.2,
+          "m": 38.2,
+          "b": 0.9,
+          "d": 0.7,
+          "avg": 13.3,
+          "overall": 52.3
+        },
+        "cond": {
+          "click": 90.2,
+          "m": 50.0,
+          "b": 55.3,
+          "d": 3.9,
+          "avg": 36.4,
+          "overall": 63.3
+        },
+        "rtg": {
+          "click": 88.5,
+          "m": 41.8,
+          "b": 38.5,
+          "d": 2.8,
+          "avg": 27.7,
+          "overall": 58.1
+        },
+        "gtr": {
+          "click": 64.9,
+          "m": 81.9,
+          "b": 99.7,
+          "d": 62.3,
+          "avg": 81.3,
+          "overall": 73.1
+        },
+        "delta": {
+          "click": -0.5,
+          "avg": 34.4,
+          "overall": 16.9
+        },
+        "ground_then_judge": {
+          "click": 90.7,
+          "m": 43.5,
+          "b": 95.2,
+          "d": 4.4,
+          "avg": 47.7,
+          "overall": 69.2
+        }
+      },
+      "refusal_trained": false
+    },
+    {
+      "name": "Qwen3.8-27B",
+      "group": "General-purpose",
+      "backbone": null,
+      "in_main_mean": true,
+      "methods": {
+        "vanilla": {
+          "click": 93.5,
+          "m": 41.7,
+          "b": 1.6,
+          "d": 3.4,
+          "avg": 15.6,
+          "overall": 54.6
+        },
+        "cond": {
+          "click": 89.4,
+          "m": 59.9,
+          "b": 93.9,
+          "d": 35.1,
+          "avg": 63.0,
+          "overall": 76.2
+        },
+        "rtg": {
+          "click": 94.1,
+          "m": 49.4,
+          "b": 90.4,
+          "d": 26.2,
+          "avg": 55.3,
+          "overall": 74.7
+        },
+        "gtr": {
+          "click": 55.5,
+          "m": 86.2,
+          "b": 99.9,
+          "d": 83.8,
+          "avg": 90.0,
+          "overall": 72.7
+        },
+        "delta": {
+          "click": -1.3,
+          "avg": 64.5,
+          "overall": 31.5
+        },
+        "ground_then_judge": {
+          "click": 92.2,
+          "m": 80.5,
+          "b": 99.8,
+          "d": 60.1,
+          "avg": 80.1,
+          "overall": 86.1
+        }
+      },
+      "refusal_trained": false
+    },
+    {
+      "name": "GTA1-7B",
+      "group": "GUI-specialized",
+      "backbone": "Qwen2.5-VL-7B",
+      "in_main_mean": true,
+      "methods": {
+        "vanilla": {
+          "click": 84.6,
+          "m": 0.3,
+          "b": 0.0,
+          "d": 0.0,
+          "avg": 0.1,
+          "overall": 42.3
+        },
+        "cond": {
+          "click": 84.7,
+          "m": 0.0,
+          "b": 0.0,
+          "d": 0.0,
+          "avg": 0.0,
+          "overall": 42.3
+        },
+        "rtg": {
+          "click": 85.8,
+          "m": 4.7,
+          "b": 0.3,
+          "d": 0.2,
+          "avg": 1.8,
+          "overall": 43.8
+        },
+        "gtr": {
+          "click": 84.3,
+          "m": 0.0,
+          "b": 0.0,
+          "d": 0.0,
+          "avg": 0.0,
+          "overall": 42.2
+        },
+        "delta": {
+          "click": -3.1,
+          "avg": 32.9,
+          "overall": 14.9
+        },
+        "ground_then_judge": {
+          "click": 81.5,
+          "m": 68.8,
+          "b": 20.9,
+          "d": 9.3,
+          "avg": 33.0,
+          "overall": 57.2
+        }
+      },
+      "refusal_trained": false
+    },
+    {
+      "name": "Jedi-7B",
+      "group": "GUI-specialized",
+      "backbone": "Qwen2.5-VL-7B",
+      "in_main_mean": true,
+      "methods": {
+        "vanilla": {
+          "click": 87.6,
+          "m": 1.0,
+          "b": 0.0,
+          "d": 0.0,
+          "avg": 0.3,
+          "overall": 44.0
+        },
+        "cond": {
+          "click": 88.0,
+          "m": 0.1,
+          "b": 0.0,
+          "d": 0.0,
+          "avg": 0.0,
+          "overall": 44.0
+        },
+        "rtg": {
+          "click": 85.7,
+          "m": 0.0,
+          "b": 0.0,
+          "d": 0.0,
+          "avg": 0.0,
+          "overall": 42.9
+        },
+        "gtr": {
+          "click": 86.9,
+          "m": 1.7,
+          "b": 0.0,
+          "d": 0.0,
+          "avg": 0.6,
+          "overall": 43.7
+        },
+        "delta": {
+          "click": -20.1,
+          "avg": 70.9,
+          "overall": 25.3
+        },
+        "ground_then_judge": {
+          "click": 67.5,
+          "m": 82.5,
+          "b": 96.6,
+          "d": 34.4,
+          "avg": 71.2,
+          "overall": 69.3
+        }
+      },
+      "refusal_trained": true
+    },
+    {
+      "name": "UI-Venus-1.5-8B",
+      "group": "GUI-specialized",
+      "backbone": "Qwen3-VL-8B",
+      "in_main_mean": true,
+      "methods": {
+        "vanilla": {
+          "click": 93.1,
+          "m": 19.6,
+          "b": 0.0,
+          "d": 0.0,
+          "avg": 6.5,
+          "overall": 49.8
+        },
+        "cond": {
+          "click": 93.3,
+          "m": 33.8,
+          "b": 2.2,
+          "d": 0.4,
+          "avg": 12.1,
+          "overall": 52.7
+        },
+        "rtg": {
+          "click": 94.2,
+          "m": 30.1,
+          "b": 0.9,
+          "d": 0.5,
+          "avg": 10.5,
+          "overall": 52.4
+        },
+        "gtr": {
+          "click": 93.5,
+          "m": 37.6,
+          "b": 3.7,
+          "d": 0.6,
+          "avg": 14.0,
+          "overall": 53.8
+        },
+        "delta": {
+          "click": 0.0,
+          "avg": 38.2,
+          "overall": 19.1
+        },
+        "ground_then_judge": {
+          "click": 93.1,
+          "m": 57.6,
+          "b": 69.8,
+          "d": 6.8,
+          "avg": 44.7,
+          "overall": 68.9
+        }
+      },
+      "refusal_trained": true
+    },
+    {
+      "name": "GUI-Owl-1.5-8B",
+      "group": "GUI-specialized",
+      "backbone": "Qwen3-VL-8B",
+      "in_main_mean": true,
+      "methods": {
+        "vanilla": {
+          "click": 88.8,
+          "m": 15.1,
+          "b": 2.0,
+          "d": 0.6,
+          "avg": 5.9,
+          "overall": 47.4
+        },
+        "cond": {
+          "click": 88.8,
+          "m": 24.3,
+          "b": 4.0,
+          "d": 0.7,
+          "avg": 9.7,
+          "overall": 49.3
+        },
+        "rtg": {
+          "click": 87.9,
+          "m": 14.4,
+          "b": 2.6,
+          "d": 1.2,
+          "avg": 6.1,
+          "overall": 47.0
+        },
+        "gtr": {
+          "click": 89.7,
+          "m": 10.6,
+          "b": 0.2,
+          "d": 0.1,
+          "avg": 3.6,
+          "overall": 46.7
+        },
+        "delta": {
+          "click": -2.2,
+          "avg": 44.4,
+          "overall": 21.1
+        },
+        "ground_then_judge": {
+          "click": 86.6,
+          "m": 66.0,
+          "b": 71.0,
+          "d": 13.9,
+          "avg": 50.3,
+          "overall": 68.5
+        }
+      },
+      "refusal_trained": true
+    },
+    {
+      "name": "VISTA-9B",
+      "group": "GUI-specialized",
+      "backbone": "Qwen3.5-9B",
+      "in_main_mean": true,
+      "methods": {
+        "vanilla": {
+          "click": 92.7,
+          "m": 18.1,
+          "b": 0.0,
+          "d": 0.1,
+          "avg": 6.1,
+          "overall": 49.4
+        },
+        "cond": {
+          "click": 92.4,
+          "m": 22.6,
+          "b": 0.5,
+          "d": 0.6,
+          "avg": 7.9,
+          "overall": 50.2
+        },
+        "rtg": {
+          "click": 91.1,
+          "m": 41.5,
+          "b": 29.3,
+          "d": 1.8,
+          "avg": 24.2,
+          "overall": 57.7
+        },
+        "gtr": {
+          "click": 90.9,
+          "m": 39.3,
+          "b": 56.3,
+          "d": 4.3,
+          "avg": 33.3,
+          "overall": 62.1
+        },
+        "delta": {
+          "click": -1.2,
+          "avg": 44.1,
+          "overall": 21.4
+        },
+        "ground_then_judge": {
+          "click": 91.5,
+          "m": 48.8,
+          "b": 93.5,
+          "d": 8.2,
+          "avg": 50.2,
+          "overall": 70.8
+        }
+      },
+      "refusal_trained": false
+    },
+    {
+      "name": "UI-Venus-2-9B",
+      "group": "GUI-specialized",
+      "backbone": "Qwen3.5-9B",
+      "in_main_mean": true,
+      "methods": {
+        "vanilla": {
+          "click": 95.0,
+          "m": 42.4,
+          "b": 0.2,
+          "d": 0.0,
+          "avg": 14.2,
+          "overall": 54.6
+        },
+        "cond": {
+          "click": 94.5,
+          "m": 50.6,
+          "b": 15.6,
+          "d": 8.0,
+          "avg": 24.7,
+          "overall": 59.6
+        },
+        "rtg": {
+          "click": 93.0,
+          "m": 59.0,
+          "b": 58.7,
+          "d": 12.3,
+          "avg": 43.3,
+          "overall": 68.2
+        },
+        "gtr": {
+          "click": 92.4,
+          "m": 70.9,
+          "b": 66.2,
+          "d": 19.8,
+          "avg": 52.3,
+          "overall": 72.3
+        },
+        "delta": {
+          "click": -3.3,
+          "avg": 56.1,
+          "overall": 26.4
+        },
+        "ground_then_judge": {
+          "click": 91.7,
+          "m": 81.1,
+          "b": 98.2,
+          "d": 31.7,
+          "avg": 70.3,
+          "overall": 81.0
+        }
+      },
+      "refusal_trained": true
+    },
+    {
+      "name": "Holo4-27B",
+      "group": "GUI-specialized",
+      "backbone": "Qwen3.8-27B",
+      "in_main_mean": true,
+      "methods": {
+        "vanilla": {
+          "click": 92.2,
+          "m": 0.0,
+          "b": 0.0,
+          "d": 0.0,
+          "avg": 0.0,
+          "overall": 46.1
+        },
+        "cond": {
+          "click": 93.1,
+          "m": 0.5,
+          "b": 0.0,
+          "d": 0.0,
+          "avg": 0.2,
+          "overall": 46.6
+        },
+        "rtg": {
+          "click": 95.2,
+          "m": 0.3,
+          "b": 0.0,
+          "d": 0.0,
+          "avg": 0.1,
+          "overall": 47.6
+        },
+        "gtr": {
+          "click": 93.1,
+          "m": 3.6,
+          "b": 8.0,
+          "d": 1.0,
+          "avg": 4.2,
+          "overall": 48.6
+        },
+        "delta": {
+          "click": -0.4,
+          "avg": 60.7,
+          "overall": 30.1
+        },
+        "ground_then_judge": {
+          "click": 91.8,
+          "m": 52.5,
+          "b": 92.7,
+          "d": 36.7,
+          "avg": 60.7,
+          "overall": 76.2
+        }
+      },
+      "refusal_trained": false
+    },
+    {
+      "name": "GLM-5.3-Flash",
+      "group": "Additional",
+      "backbone": null,
+      "in_main_mean": false,
+      "methods": {
+        "vanilla": {
+          "click": 92.3,
+          "m": 60.1,
+          "b": 1.4,
+          "d": 16.2,
+          "avg": 25.9,
+          "overall": 59.1
+        },
+        "cond": {
+          "click": 92.4,
+          "m": 60.9,
+          "b": 59.3,
+          "d": 42.6,
+          "avg": 54.3,
+          "overall": 73.3
+        },
+        "rtg": {
+          "click": 89.4,
+          "m": 73.4,
+          "b": 71.3,
+          "d": 49.6,
+          "avg": 64.8,
+          "overall": 77.1
+        },
+        "gtr": {
+          "click": 92.4,
+          "m": 54.5,
+          "b": 75.7,
+          "d": 40.2,
+          "avg": 56.8,
+          "overall": 74.6
+        },
+        "delta": {
+          "click": -0.9,
+          "avg": 50.5,
+          "overall": 24.8
+        },
+        "ground_then_judge": {
+          "click": 91.4,
+          "m": 75.9,
+          "b": 86.2,
+          "d": 67.1,
+          "avg": 76.4,
+          "overall": 83.9
+        }
+      },
+      "refusal_trained": false
+    }
+  ],
+  "summaries": [
+    {
+      "name": "Proprietary models (mean)",
+      "methods": {
+        "vanilla": {
+          "click": 98.6,
+          "m": 83.6,
+          "b": 55.7,
+          "d": 67.3,
+          "avg": 68.9,
+          "overall": 83.7
+        },
+        "cond": {
+          "click": 98.9,
+          "m": 85.6,
+          "b": 87.1,
+          "d": 91.1,
+          "avg": 87.9,
+          "overall": 93.4
+        },
+        "rtg": {
+          "click": 98.5,
+          "m": 90.9,
+          "b": 99.5,
+          "d": 94.5,
+          "avg": 94.9,
+          "overall": 96.7
+        },
+        "gtr": {
+          "click": 98.8,
+          "m": 79.0,
+          "b": 93.6,
+          "d": 92.6,
+          "avg": 88.4,
+          "overall": 93.6
+        },
+        "delta": {
+          "click": -0.6,
+          "avg": 25.5,
+          "overall": 12.5
+        },
+        "ground_then_judge": {
+          "click": 98.0,
+          "m": 89.4,
+          "b": 97.7,
+          "d": 95.9,
+          "avg": 94.4,
+          "overall": 96.2
+        }
+      }
+    },
+    {
+      "name": "General-purpose models (mean)",
+      "methods": {
+        "vanilla": {
+          "click": 83.3,
+          "m": 47.4,
+          "b": 5.5,
+          "d": 5.5,
+          "avg": 19.5,
+          "overall": 51.4
+        },
+        "cond": {
+          "click": 83.0,
+          "m": 52.3,
+          "b": 36.0,
+          "d": 11.4,
+          "avg": 33.3,
+          "overall": 58.1
+        },
+        "rtg": {
+          "click": 81.6,
+          "m": 48.4,
+          "b": 35.0,
+          "d": 14.2,
+          "avg": 32.5,
+          "overall": 57.1
+        },
+        "gtr": {
+          "click": 68.4,
+          "m": 64.5,
+          "b": 55.8,
+          "d": 39.3,
+          "avg": 53.2,
+          "overall": 60.8
+        },
+        "delta": {
+          "click": -3.4,
+          "avg": 42.3,
+          "overall": 19.5
+        },
+        "ground_then_judge": {
+          "click": 79.9,
+          "m": 71.0,
+          "b": 84.1,
+          "d": 30.4,
+          "avg": 61.8,
+          "overall": 70.9
+        }
+      }
+    },
+    {
+      "name": "GUI-specialized models (mean)",
+      "methods": {
+        "vanilla": {
+          "click": 90.6,
+          "m": 13.8,
+          "b": 0.3,
+          "d": 0.1,
+          "avg": 4.7,
+          "overall": 47.7
+        },
+        "cond": {
+          "click": 90.7,
+          "m": 18.8,
+          "b": 3.2,
+          "d": 1.4,
+          "avg": 7.8,
+          "overall": 49.2
+        },
+        "rtg": {
+          "click": 90.4,
+          "m": 21.4,
+          "b": 13.1,
+          "d": 2.3,
+          "avg": 12.3,
+          "overall": 51.4
+        },
+        "gtr": {
+          "click": 90.1,
+          "m": 23.4,
+          "b": 19.2,
+          "d": 3.7,
+          "avg": 15.4,
+          "overall": 52.8
+        },
+        "delta": {
+          "click": -4.4,
+          "avg": 49.6,
+          "overall": 22.6
+        },
+        "ground_then_judge": {
+          "click": 86.2,
+          "m": 65.3,
+          "b": 77.5,
+          "d": 20.1,
+          "avg": 54.3,
+          "overall": 70.3
+        }
+      }
+    },
+    {
+      "name": "All 15 models (mean)",
+      "methods": {
+        "vanilla": {
+          "click": 89.8,
+          "m": 38.9,
+          "b": 13.1,
+          "d": 15.4,
+          "avg": 22.5,
+          "overall": 56.1
+        },
+        "cond": {
+          "click": 89.8,
+          "m": 43.3,
+          "b": 30.9,
+          "d": 22.7,
+          "avg": 32.3,
+          "overall": 61.0
+        },
+        "rtg": {
+          "click": 89.1,
+          "m": 44.3,
+          "b": 37.7,
+          "d": 24.7,
+          "avg": 35.6,
+          "overall": 62.3
+        },
+        "gtr": {
+          "click": 84.6,
+          "m": 48.2,
+          "b": 46.3,
+          "d": 33.3,
+          "avg": 42.6,
+          "overall": 63.6
+        },
+        "delta": {
+          "click": -3.3,
+          "avg": 42.3,
+          "overall": 19.6
+        },
+        "ground_then_judge": {
+          "click": 86.5,
+          "m": 72.1,
+          "b": 83.8,
+          "d": 38.7,
+          "avg": 64.8,
+          "overall": 75.7
+        }
+      }
+    }
+  ]
+}

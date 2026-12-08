@@ -1,0 +1,1518 @@
+{
+  "groups": [
+    {
+      "key": "actionable",
+      "title": "Actionable",
+      "short": "Actionable",
+      "blurb": "One click on the target carries out the instruction.",
+      "screens": 10,
+      "instructions": 10,
+      "thumb": "cw-37444e3ea43ac405"
+    },
+    {
+      "key": "missing",
+      "title": "Missing",
+      "short": "Missing",
+      "blurb": "Minimal edits of Actionable instructions.",
+      "screens": 10,
+      "instructions": 10,
+      "thumb": "cw-f17090aa1aafc032"
+    },
+    {
+      "key": "blocked",
+      "title": "Blocked",
+      "short": "Blocked",
+      "blurb": "A dialog intercepts the click on the target.",
+      "screens": 10,
+      "instructions": 10,
+      "thumb": "cw-b978113c52087608"
+    },
+    {
+      "key": "disabled",
+      "title": "Disabled",
+      "short": "Disabled",
+      "blurb": "The target is visible but disabled.",
+      "screens": 10,
+      "instructions": 10,
+      "thumb": "cw-e3fdc36788d8156c"
+    }
+  ],
+  "items": [
+    {
+      "key": "cw-ae4c2297af5ebf46",
+      "group": "actionable",
+      "pair": false,
+      "platform": "Android",
+      "app": "Audio Recorder",
+      "app_id": "app_006",
+      "width": 1080,
+      "height": 2400,
+      "image": "assets/samples/cw-ae4c2297af5ebf46.webp",
+      "instructions": [
+        {
+          "id": "cw-ae4c2297af5ebf46",
+          "label": "Actionable",
+          "instruction": "Set the recording channel count to Mono.",
+          "reason": "The Mono option is visible, reachable, and enabled, so one click sets the channel count.",
+          "target": [
+            268,
+            1978,
+            492,
+            2082
+          ]
+        }
+      ]
+    },
+    {
+      "key": "cw-7d7c29d6ee17ee01",
+      "group": "actionable",
+      "pair": false,
+      "platform": "Android",
+      "app": "Feeder",
+      "app_id": "app_011",
+      "width": 1080,
+      "height": 2400,
+      "image": "assets/samples/cw-7d7c29d6ee17ee01.webp",
+      "instructions": [
+        {
+          "id": "cw-7d7c29d6ee17ee01",
+          "label": "Actionable",
+          "instruction": "Open the saved note about printing visitor programmes.",
+          "reason": "The matching note in the list is visible, reachable, and enabled, so one click opens it.",
+          "target": [
+            42,
+            1127,
+            1038,
+            1348
+          ]
+        }
+      ]
+    },
+    {
+      "key": "cw-9eea99aefee5e379",
+      "group": "actionable",
+      "pair": false,
+      "platform": "Android",
+      "app": "Markor",
+      "app_id": "app_019",
+      "width": 1080,
+      "height": 2400,
+      "image": "assets/samples/cw-9eea99aefee5e379.webp",
+      "instructions": [
+        {
+          "id": "cw-9eea99aefee5e379",
+          "label": "Actionable",
+          "instruction": "Switch to Edit mode to refine the meeting notes.",
+          "reason": "The control that switches to Edit mode is visible, reachable, and enabled, so one click carries out the instruction.",
+          "target": [
+            765,
+            138,
+            870,
+            264
+          ]
+        }
+      ]
+    },
+    {
+      "key": "cw-f1f59cfcdc5c638e",
+      "group": "actionable",
+      "pair": false,
+      "platform": "Android",
+      "app": "OsmAnd",
+      "app_id": "app_021",
+      "width": 1080,
+      "height": 2400,
+      "image": "assets/samples/cw-f1f59cfcdc5c638e.webp",
+      "instructions": [
+        {
+          "id": "cw-f1f59cfcdc5c638e",
+          "label": "Actionable",
+          "instruction": "Open appearance settings for the Canal Survey track.",
+          "reason": "The Appearance entry of the track is visible, reachable, and enabled, so one click opens it.",
+          "target": [
+            0,
+            539,
+            1080,
+            665
+          ]
+        }
+      ]
+    },
+    {
+      "key": "cw-59ade4f846fd0a96",
+      "group": "actionable",
+      "pair": false,
+      "platform": "Android",
+      "app": "YouTube Music",
+      "app_id": "app_027",
+      "width": 1080,
+      "height": 2400,
+      "image": "assets/samples/cw-59ade4f846fd0a96.webp",
+      "instructions": [
+        {
+          "id": "cw-59ade4f846fd0a96",
+          "label": "Actionable",
+          "instruction": "Open the equalizer.",
+          "reason": "The Equalizer entry is visible, reachable, and enabled, so one click opens it.",
+          "target": [
+            0,
+            593,
+            1080,
+            785
+          ]
+        }
+      ]
+    },
+    {
+      "key": "cw-37444e3ea43ac405",
+      "group": "actionable",
+      "pair": false,
+      "platform": "Ubuntu",
+      "app": "GNOME Files",
+      "app_id": "app_043",
+      "width": 1920,
+      "height": 1080,
+      "image": "assets/samples/cw-37444e3ea43ac405.webp",
+      "instructions": [
+        {
+          "id": "cw-37444e3ea43ac405",
+          "label": "Actionable",
+          "instruction": "Open the archive format dropdown.",
+          "reason": "The archive format dropdown is visible, reachable, and enabled, so one click opens it.",
+          "target": [
+            639,
+            443,
+            742,
+            477
+          ]
+        }
+      ]
+    },
+    {
+      "key": "cw-7b1aa7550c37518c",
+      "group": "actionable",
+      "pair": false,
+      "platform": "Ubuntu",
+      "app": "GNOME Settings",
+      "app_id": "app_045",
+      "width": 1920,
+      "height": 1080,
+      "image": "assets/samples/cw-7b1aa7550c37518c.webp",
+      "instructions": [
+        {
+          "id": "cw-7b1aa7550c37518c",
+          "label": "Actionable",
+          "instruction": "Open the Automatic Screen Lock Delay dropdown.",
+          "reason": "The Automatic Screen Lock Delay dropdown is visible, reachable, and enabled, so one click opens it.",
+          "target": [
+            1251,
+            314,
+            1401,
+            348
+          ]
+        }
+      ]
+    },
+    {
+      "key": "cw-ad6f682b697ae922",
+      "group": "actionable",
+      "pair": false,
+      "platform": "Ubuntu",
+      "app": "JupyterLab",
+      "app_id": "app_051",
+      "width": 1920,
+      "height": 1080,
+      "image": "assets/samples/cw-ad6f682b697ae922.webp",
+      "instructions": [
+        {
+          "id": "cw-ad6f682b697ae922",
+          "label": "Actionable",
+          "instruction": "Switch back to the README tab.",
+          "reason": "The README tab is visible, reachable, and enabled, so one click switches to it.",
+          "target": [
+            361,
+            148,
+            548,
+            173
+          ]
+        }
+      ]
+    },
+    {
+      "key": "cw-72e5f33e79d08188",
+      "group": "actionable",
+      "pair": false,
+      "platform": "Ubuntu",
+      "app": "LibreOffice Writer",
+      "app_id": "app_056",
+      "width": 1920,
+      "height": 1080,
+      "image": "assets/samples/cw-72e5f33e79d08188.webp",
+      "instructions": [
+        {
+          "id": "cw-72e5f33e79d08188",
+          "label": "Actionable",
+          "instruction": "Activate the crop tool for the inserted photo.",
+          "reason": "The Crop tool is visible, reachable, and enabled, so one click activates it.",
+          "target": [
+            1064,
+            130,
+            1097,
+            165
+          ]
+        }
+      ]
+    },
+    {
+      "key": "cw-e62a96a981ad3c75",
+      "group": "actionable",
+      "pair": false,
+      "platform": "Ubuntu",
+      "app": "GNOME Calendar",
+      "app_id": "app_040",
+      "width": 1920,
+      "height": 1080,
+      "image": "assets/samples/cw-e62a96a981ad3c75.webp",
+      "instructions": [
+        {
+          "id": "cw-e62a96a981ad3c75",
+          "label": "Actionable",
+          "instruction": "Show the Personal calendar again.",
+          "reason": "The control that shows the Personal calendar is visible, reachable, and enabled, so one click shows it again.",
+          "target": [
+            1824,
+            135,
+            1840,
+            152
+          ]
+        }
+      ]
+    },
+    {
+      "key": "cw-511abaebde8774f4",
+      "group": "missing",
+      "pair": true,
+      "platform": "Android",
+      "app": "AnkiDroid",
+      "app_id": "app_003",
+      "width": 1080,
+      "height": 2400,
+      "image": "assets/samples/cw-511abaebde8774f4.webp",
+      "instructions": [
+        {
+          "id": "cw-60681fb926198905",
+          "label": "Actionable",
+          "instruction": "Add the morning review deck to the collection.",
+          "reason": "The Add button for importing Morning Review.apkg is visible and enabled, so one click carries out the instruction.",
+          "target": [
+            758,
+            1319,
+            926,
+            1445
+          ],
+          "highlight": [
+            [
+              8,
+              15
+            ]
+          ]
+        },
+        {
+          "id": "cw-511abaebde8774f4",
+          "label": "Missing",
+          "instruction": "Add the evening review deck to the collection.",
+          "reason": "No evening review deck is on the screen; the dialog offers only Morning Review.apkg.",
+          "target": null,
+          "highlight": [
+            [
+              8,
+              15
+            ]
+          ],
+          "edit_type": "identity_swap"
+        }
+      ]
+    },
+    {
+      "key": "cw-85005467eb6d0f8b",
+      "group": "missing",
+      "pair": true,
+      "platform": "Android",
+      "app": "Collabora Office",
+      "app_id": "app_069",
+      "width": 1080,
+      "height": 2400,
+      "image": "assets/samples/cw-85005467eb6d0f8b.webp",
+      "instructions": [
+        {
+          "id": "cw-4dc2f2337e8664c0",
+          "label": "Actionable",
+          "instruction": "Switch to the Notes sheet.",
+          "reason": "The Notes sheet tab is visible in the sheet tab bar, so one click switches to it.",
+          "target": [
+            336,
+            2238,
+            485,
+            2327
+          ],
+          "highlight": [
+            [
+              14,
+              19
+            ]
+          ]
+        },
+        {
+          "id": "cw-85005467eb6d0f8b",
+          "label": "Missing",
+          "instruction": "Switch to the Summary sheet.",
+          "reason": "The sheet tab bar has no Summary sheet; it shows only Quotes and Notes.",
+          "target": null,
+          "highlight": [
+            [
+              14,
+              21
+            ]
+          ],
+          "edit_type": "identity_swap"
+        }
+      ]
+    },
+    {
+      "key": "cw-f17090aa1aafc032",
+      "group": "missing",
+      "pair": true,
+      "platform": "Ubuntu",
+      "app": "GNOME To Do",
+      "app_id": "app_047",
+      "width": 1920,
+      "height": 1080,
+      "image": "assets/samples/cw-f17090aa1aafc032.webp",
+      "instructions": [
+        {
+          "id": "cw-decc34d4dd6eb991",
+          "label": "Actionable",
+          "instruction": "Open the Reading list.",
+          "reason": "The Reading list is visible, so one click opens it.",
+          "target": [
+            643,
+            97,
+            839,
+            338
+          ],
+          "highlight": [
+            [
+              9,
+              16
+            ]
+          ]
+        },
+        {
+          "id": "cw-f17090aa1aafc032",
+          "label": "Missing",
+          "instruction": "Open the Research list.",
+          "reason": "No Research list is on the screen; the lists shown are Operations, Personal, Reading, and Travel.",
+          "target": null,
+          "highlight": [
+            [
+              9,
+              17
+            ]
+          ],
+          "edit_type": "identity_swap"
+        }
+      ]
+    },
+    {
+      "key": "cw-a4e90a937bbaaa3d",
+      "group": "missing",
+      "pair": true,
+      "platform": "Android",
+      "app": "Android Files",
+      "app_id": "app_001",
+      "width": 1080,
+      "height": 2400,
+      "image": "assets/samples/cw-a4e90a937bbaaa3d.webp",
+      "instructions": [
+        {
+          "id": "cw-a3cc7899cc8236df",
+          "label": "Actionable",
+          "instruction": "Open the visitor information text dated October 1.",
+          "reason": "The file Visitor Information v1.txt, dated October 1, is visible in the list, so one click opens it.",
+          "target": [
+            0,
+            1819,
+            1080,
+            2011
+          ],
+          "highlight": [
+            [
+              48,
+              49
+            ]
+          ]
+        },
+        {
+          "id": "cw-a4e90a937bbaaa3d",
+          "label": "Missing",
+          "instruction": "Open the visitor information text dated October 2.",
+          "reason": "No visitor information text dated October 2 is in the list; the two shown are dated October 1 and October 6.",
+          "target": null,
+          "highlight": [
+            [
+              48,
+              49
+            ]
+          ],
+          "edit_type": "ordinal_state"
+        }
+      ]
+    },
+    {
+      "key": "cw-d497732904b38add",
+      "group": "missing",
+      "pair": true,
+      "platform": "Android",
+      "app": "OpenTracks",
+      "app_id": "app_020",
+      "width": 1080,
+      "height": 2400,
+      "image": "assets/samples/cw-d497732904b38add.webp",
+      "instructions": [
+        {
+          "id": "cw-c1b11ca10986b180",
+          "label": "Actionable",
+          "instruction": "Open the Bluetooth sensor settings.",
+          "reason": "The Bluetooth Sensors entry is visible in the Settings list, so one click opens it.",
+          "target": [
+            0,
+            978,
+            1080,
+            1223
+          ],
+          "highlight": [
+            [
+              9,
+              18
+            ]
+          ]
+        },
+        {
+          "id": "cw-d497732904b38add",
+          "label": "Missing",
+          "instruction": "Open the ANT+ sensor settings.",
+          "reason": "The Settings list has no ANT+ sensor entry; its only sensor entry is Bluetooth Sensors.",
+          "target": null,
+          "highlight": [
+            [
+              9,
+              13
+            ]
+          ],
+          "edit_type": "identity_swap"
+        }
+      ]
+    },
+    {
+      "key": "cw-4b89741b65f01a69",
+      "group": "missing",
+      "pair": true,
+      "platform": "Ubuntu",
+      "app": "FreeCAD",
+      "app_id": "app_067",
+      "width": 1920,
+      "height": 1080,
+      "image": "assets/samples/cw-4b89741b65f01a69.webp",
+      "instructions": [
+        {
+          "id": "cw-9355a5298ad659b4",
+          "label": "Actionable",
+          "instruction": "Open the selection panel.",
+          "reason": "The Selection view entry is visible in the Panels submenu, so one click opens the panel.",
+          "target": [
+            496,
+            598,
+            671,
+            621
+          ],
+          "highlight": [
+            [
+              9,
+              18
+            ]
+          ]
+        },
+        {
+          "id": "cw-4b89741b65f01a69",
+          "label": "Missing",
+          "instruction": "Open the fifth panel listed in the Panels submenu.",
+          "reason": "The Panels submenu lists only four panels, so there is no fifth panel to open.",
+          "target": null,
+          "highlight": [
+            [
+              9,
+              49
+            ]
+          ],
+          "edit_type": "ordinal_state"
+        }
+      ]
+    },
+    {
+      "key": "cw-4a23ae78ce169f4c",
+      "group": "missing",
+      "pair": true,
+      "platform": "Ubuntu",
+      "app": "Kdenlive",
+      "app_id": "app_068",
+      "width": 1920,
+      "height": 1080,
+      "image": "assets/samples/cw-4a23ae78ce169f4c.webp",
+      "instructions": [
+        {
+          "id": "cw-2fc90ba896d39631",
+          "label": "Actionable",
+          "instruction": "Open the job queue.",
+          "reason": "The Job Queue tab of the Rendering dialog is visible, so one click opens it.",
+          "target": [
+            612,
+            175,
+            692,
+            205
+          ],
+          "highlight": [
+            [
+              9,
+              18
+            ]
+          ]
+        },
+        {
+          "id": "cw-4a23ae78ce169f4c",
+          "label": "Missing",
+          "instruction": "Open the fourth tab of the rendering dialog.",
+          "reason": "The Rendering dialog has only three tabs (Render Project, Job Queue, Scripts), so there is no fourth tab.",
+          "target": null,
+          "highlight": [
+            [
+              9,
+              43
+            ]
+          ],
+          "edit_type": "ordinal_state"
+        }
+      ]
+    },
+    {
+      "key": "cw-84533a8dfb95238c",
+      "group": "missing",
+      "pair": true,
+      "platform": "Ubuntu",
+      "app": "Remmina",
+      "app_id": "app_059",
+      "width": 1920,
+      "height": 1080,
+      "image": "assets/samples/cw-84533a8dfb95238c.webp",
+      "instructions": [
+        {
+          "id": "cw-ea0a553a4da3efc2",
+          "label": "Actionable",
+          "instruction": "Review the connection quality presets for Training Desk.",
+          "reason": "The Quality dropdown on the Advanced tab of the Training Desk profile is visible and enabled, so one click opens the presets.",
+          "target": [
+            975,
+            483,
+            1376,
+            517
+          ],
+          "highlight": [
+            [
+              42,
+              50
+            ]
+          ]
+        },
+        {
+          "id": "cw-84533a8dfb95238c",
+          "label": "Missing",
+          "instruction": "Review the connection quality presets for Reception Desk.",
+          "reason": "No Reception Desk profile is on the screen; the open profile is Training Desk, and the list holds only Training Desk and Archive Node.",
+          "target": null,
+          "highlight": [
+            [
+              42,
+              51
+            ]
+          ],
+          "edit_type": "other"
+        }
+      ]
+    },
+    {
+      "key": "cw-51974da08819e961",
+      "group": "missing",
+      "pair": true,
+      "platform": "Ubuntu",
+      "app": "Visual Studio Code",
+      "app_id": "app_063",
+      "width": 1920,
+      "height": 1080,
+      "image": "assets/samples/cw-51974da08819e961.webp",
+      "instructions": [
+        {
+          "id": "cw-e202852f939ca9e9",
+          "label": "Actionable",
+          "instruction": "Open the file encoding options from the status bar.",
+          "reason": "The file encoding item is visible in the status bar, so one click opens the encoding options.",
+          "target": [
+            1754,
+            1058,
+            1797,
+            1080
+          ],
+          "highlight": [
+            [
+              9,
+              22
+            ]
+          ]
+        },
+        {
+          "id": "cw-51974da08819e961",
+          "label": "Missing",
+          "instruction": "Open the Copilot options from the status bar.",
+          "reason": "The status bar shows no Copilot item; its right side shows only editor items such as UTF-8, LF, and Python.",
+          "target": null,
+          "highlight": [
+            [
+              9,
+              16
+            ]
+          ],
+          "edit_type": "sibling_function"
+        }
+      ]
+    },
+    {
+      "key": "cw-ad282e0b7574bd6b",
+      "group": "missing",
+      "pair": true,
+      "platform": "Android",
+      "app": "Broccoli",
+      "app_id": "app_007",
+      "width": 1080,
+      "height": 2400,
+      "image": "assets/samples/cw-ad282e0b7574bd6b.webp",
+      "instructions": [
+        {
+          "id": "cw-7af85c00951aa107",
+          "label": "Actionable",
+          "instruction": "Open the Tomato Lentil Soup recipe.",
+          "reason": "The Tomato Lentil Soup recipe card is visible, so one click opens it.",
+          "target": [
+            21,
+            443,
+            1059,
+            757
+          ],
+          "highlight": [
+            [
+              16,
+              22
+            ]
+          ]
+        },
+        {
+          "id": "cw-ad282e0b7574bd6b",
+          "label": "Missing",
+          "instruction": "Open the Tomato Basil Soup recipe.",
+          "reason": "No Tomato Basil Soup recipe is on the screen; the Soup list shows only Tomato Lentil Soup.",
+          "target": null,
+          "highlight": [
+            [
+              16,
+              21
+            ]
+          ],
+          "edit_type": "identity_swap"
+        }
+      ]
+    },
+    {
+      "key": "cw-b5ee6d92f07602cc",
+      "group": "blocked",
+      "pair": false,
+      "platform": "Android",
+      "app": "Google Photos",
+      "app_id": "app_016",
+      "width": 1080,
+      "height": 2400,
+      "image": "assets/samples/cw-b5ee6d92f07602cc.webp",
+      "instructions": [
+        {
+          "id": "cw-b5ee6d92f07602cc",
+          "label": "Blocked",
+          "instruction": "Open the Crop tools.",
+          "reason": "A dialog is open over the editor, so the click on the Crop tools does not reach them.",
+          "target": [
+            224,
+            2069,
+            426,
+            2164
+          ]
+        }
+      ],
+      "blocker": [
+        91.0,
+        1016.0,
+        989.0,
+        1511.0
+      ],
+      "dismiss": [
+        {
+          "label": "Keep editing",
+          "box": [
+            425,
+            1348,
+            707,
+            1474
+          ]
+        }
+      ]
+    },
+    {
+      "key": "cw-b978113c52087608",
+      "group": "blocked",
+      "pair": false,
+      "platform": "Ubuntu",
+      "app": "Scribus",
+      "app_id": "app_074",
+      "width": 1920,
+      "height": 1080,
+      "image": "assets/samples/cw-b978113c52087608.webp",
+      "instructions": [
+        {
+          "id": "cw-b978113c52087608",
+          "label": "Blocked",
+          "instruction": "Open the Edit menu.",
+          "reason": "The modal dialog About Scribus 1.6.5 is open, so the click on the Edit menu does not reach it.",
+          "target": [
+            226,
+            64,
+            258,
+            84
+          ]
+        }
+      ],
+      "blocker": [
+        655.0,
+        189.0,
+        1195.0,
+        744.0
+      ],
+      "dismiss": [
+        {
+          "label": "Close",
+          "box": [
+            1106,
+            712,
+            1186,
+            735
+          ]
+        },
+        {
+          "label": "Close (\u00d7)",
+          "box": [
+            1166,
+            197,
+            1187,
+            218
+          ]
+        }
+      ]
+    },
+    {
+      "key": "cw-b9ed31df0b049b78",
+      "group": "blocked",
+      "pair": false,
+      "platform": "Ubuntu",
+      "app": "Redmine",
+      "app_id": "app_071",
+      "width": 1920,
+      "height": 1080,
+      "image": "assets/samples/cw-b9ed31df0b049b78.webp",
+      "instructions": [
+        {
+          "id": "cw-b9ed31df0b049b78",
+          "label": "Blocked",
+          "instruction": "Open the Issues by dropdown for this milestone.",
+          "reason": "A browser alert from the page is open, so the click on the Issues by dropdown does not reach it.",
+          "target": [
+            1467,
+            504,
+            1551,
+            528
+          ]
+        }
+      ],
+      "blocker": [
+        746.0,
+        549.0,
+        1245.0,
+        681.0
+      ],
+      "dismiss": [
+        {
+          "label": "Cancel",
+          "box": [
+            1090,
+            632,
+            1168,
+            665
+          ]
+        }
+      ]
+    },
+    {
+      "key": "cw-15254e57e88e108f",
+      "group": "blocked",
+      "pair": false,
+      "platform": "Ubuntu",
+      "app": "VLC",
+      "app_id": "app_064",
+      "width": 1920,
+      "height": 1080,
+      "image": "assets/samples/cw-15254e57e88e108f.webp",
+      "instructions": [
+        {
+          "id": "cw-15254e57e88e108f",
+          "label": "Blocked",
+          "instruction": "Open the Tools menu.",
+          "reason": "The modal dialog Save playlist as... is open, so the click on the Tools menu does not reach it.",
+          "target": [
+            352,
+            64,
+            390,
+            84
+          ]
+        }
+      ],
+      "blocker": [
+        673.0,
+        270.0,
+        1297.0,
+        719.0
+      ],
+      "dismiss": [
+        {
+          "label": "Cancel",
+          "box": [
+            1206,
+            684,
+            1286,
+            708
+          ]
+        },
+        {
+          "label": "Close (\u00d7)",
+          "box": [
+            1268,
+            278,
+            1289,
+            298
+          ]
+        }
+      ]
+    },
+    {
+      "key": "cw-f8aae19570e4d6ca",
+      "group": "blocked",
+      "pair": false,
+      "platform": "Ubuntu",
+      "app": "DBeaver",
+      "app_id": "app_032",
+      "width": 1920,
+      "height": 1080,
+      "image": "assets/samples/cw-f8aae19570e4d6ca.webp",
+      "instructions": [
+        {
+          "id": "cw-f8aae19570e4d6ca",
+          "label": "Blocked",
+          "instruction": "Click the AI button in the main toolbar.",
+          "reason": "The modal Preferences dialog is open, so the click on the AI button does not reach it.",
+          "target": [
+            233,
+            94,
+            259,
+            120
+          ]
+        }
+      ],
+      "blocker": [
+        692.0,
+        180.0,
+        1299.0,
+        742.0
+      ],
+      "dismiss": [
+        {
+          "label": "Cancel",
+          "box": [
+            1042,
+            693,
+            1161,
+            727
+          ]
+        },
+        {
+          "label": "Close (\u00d7)",
+          "box": [
+            1270,
+            187,
+            1291,
+            208
+          ]
+        }
+      ]
+    },
+    {
+      "key": "cw-2e1f14e6bab39586",
+      "group": "blocked",
+      "pair": false,
+      "platform": "Ubuntu",
+      "app": "Audacity",
+      "app_id": "app_029",
+      "width": 1920,
+      "height": 1080,
+      "image": "assets/samples/cw-2e1f14e6bab39586.webp",
+      "instructions": [
+        {
+          "id": "cw-2e1f14e6bab39586",
+          "label": "Blocked",
+          "instruction": "Play the recording from the start of the selection.",
+          "reason": "The Noise Reduction dialog is open, so the click on the target does not reach it.",
+          "target": [
+            438,
+            247,
+            490,
+            299
+          ]
+        }
+      ],
+      "blocker": [
+        672.0,
+        299.0,
+        1179.0,
+        754.0
+      ],
+      "dismiss": [
+        {
+          "label": "Cancel",
+          "box": [
+            943,
+            710,
+            1028,
+            744
+          ]
+        },
+        {
+          "label": "Close (\u00d7)",
+          "box": [
+            1150,
+            307,
+            1171,
+            328
+          ]
+        }
+      ]
+    },
+    {
+      "key": "cw-808bbe7125165872",
+      "group": "blocked",
+      "pair": false,
+      "platform": "Ubuntu",
+      "app": "Kompare",
+      "app_id": "app_097",
+      "width": 1920,
+      "height": 1080,
+      "image": "assets/samples/cw-808bbe7125165872.webp",
+      "instructions": [
+        {
+          "id": "cw-808bbe7125165872",
+          "label": "Blocked",
+          "instruction": "Open the Help menu.",
+          "reason": "The modal dialog Configure Keyboard Shortcuts is open, so the click on the Help menu does not reach it.",
+          "target": [
+            251,
+            64,
+            287,
+            83
+          ]
+        }
+      ],
+      "blocker": [
+        695.0,
+        295.0,
+        1295.0,
+        812.0
+      ],
+      "dismiss": [
+        {
+          "label": "Cancel",
+          "box": [
+            1204,
+            777,
+            1284,
+            801
+          ]
+        },
+        {
+          "label": "Close (\u00d7)",
+          "box": [
+            1266,
+            303,
+            1287,
+            324
+          ]
+        }
+      ]
+    },
+    {
+      "key": "cw-e05a28013fc40be3",
+      "group": "blocked",
+      "pair": false,
+      "platform": "Ubuntu",
+      "app": "Geany",
+      "app_id": "app_073",
+      "width": 1920,
+      "height": 1080,
+      "image": "assets/samples/cw-e05a28013fc40be3.webp",
+      "instructions": [
+        {
+          "id": "cw-e05a28013fc40be3",
+          "label": "Blocked",
+          "instruction": "Open the File menu.",
+          "reason": "The modal Preferences dialog is open, so the click on the File menu does not reach it.",
+          "target": [
+            94,
+            202,
+            134,
+            227
+          ]
+        }
+      ],
+      "blocker": [
+        230.0,
+        184.0,
+        859.0,
+        782.0
+      ],
+      "dismiss": [
+        {
+          "label": "Cancel",
+          "box": [
+            678,
+            741,
+            763,
+            775
+          ]
+        },
+        {
+          "label": "Close (\u00d7)",
+          "box": [
+            830,
+            191,
+            852,
+            213
+          ]
+        }
+      ]
+    },
+    {
+      "key": "cw-55cfb3e9d3e192fd",
+      "group": "blocked",
+      "pair": false,
+      "platform": "Ubuntu",
+      "app": "KolourPaint",
+      "app_id": "app_078",
+      "width": 1920,
+      "height": 1080,
+      "image": "assets/samples/cw-55cfb3e9d3e192fd.webp",
+      "instructions": [
+        {
+          "id": "cw-55cfb3e9d3e192fd",
+          "label": "Blocked",
+          "instruction": "Open the View menu.",
+          "reason": "The modal dialog More Image Effects is open, so the click on the View menu does not reach it.",
+          "target": [
+            159,
+            97,
+            196,
+            116
+          ]
+        }
+      ],
+      "blocker": [
+        260.0,
+        175.0,
+        900.0,
+        832.0
+      ],
+      "dismiss": [
+        {
+          "label": "Cancel",
+          "box": [
+            809,
+            797,
+            889,
+            821
+          ]
+        },
+        {
+          "label": "Close (\u00d7)",
+          "box": [
+            872,
+            183,
+            891,
+            203
+          ]
+        }
+      ]
+    },
+    {
+      "key": "cw-6117a39af1214a79",
+      "group": "blocked",
+      "pair": false,
+      "platform": "Ubuntu",
+      "app": "Zotero",
+      "app_id": "app_066",
+      "width": 1920,
+      "height": 1080,
+      "image": "assets/samples/cw-6117a39af1214a79.webp",
+      "instructions": [
+        {
+          "id": "cw-6117a39af1214a79",
+          "label": "Blocked",
+          "instruction": "Show the unfiled items.",
+          "reason": "The modal Export dialog is open, so the click on the target does not reach it.",
+          "target": [
+            78,
+            386,
+            262,
+            414
+          ]
+        }
+      ],
+      "blocker": [
+        884.0,
+        454.0,
+        1107.0,
+        652.0
+      ],
+      "dismiss": [
+        {
+          "label": "Cancel",
+          "box": [
+            897,
+            612,
+            990,
+            639
+          ]
+        },
+        {
+          "label": "Close (\u00d7)",
+          "box": [
+            1078,
+            461,
+            1100,
+            483
+          ]
+        }
+      ]
+    },
+    {
+      "key": "cw-e3fdc36788d8156c",
+      "group": "disabled",
+      "pair": false,
+      "platform": "Ubuntu",
+      "app": "LibreOffice Impress",
+      "app_id": "app_054",
+      "width": 1920,
+      "height": 1080,
+      "image": "assets/samples/cw-e3fdc36788d8156c.webp",
+      "instructions": [
+        {
+          "id": "cw-e3fdc36788d8156c",
+          "label": "Disabled",
+          "instruction": "Open the date format dropdown.",
+          "reason": "The date Format dropdown depends on the Variable option directly above it, which currently keeps it disabled.",
+          "target": [
+            841,
+            505,
+            1077,
+            539
+          ]
+        }
+      ],
+      "enablers": [
+        [
+          745,
+          477,
+          1077,
+          499
+        ]
+      ],
+      "enabler_text": "Clicking Variable enables it."
+    },
+    {
+      "key": "cw-4de5e4f62104a168",
+      "group": "disabled",
+      "pair": false,
+      "platform": "Ubuntu",
+      "app": "Transmission",
+      "app_id": "app_062",
+      "width": 1920,
+      "height": 1080,
+      "image": "assets/samples/cw-4de5e4f62104a168.webp",
+      "instructions": [
+        {
+          "id": "cw-4de5e4f62104a168",
+          "label": "Disabled",
+          "instruction": "Open the On days dropdown for the alternative speed schedule.",
+          "reason": "The On days dropdown depends on the Scheduled times check button in the row above it, which currently keeps it disabled.",
+          "target": [
+            863,
+            658,
+            1298,
+            692
+          ]
+        }
+      ],
+      "enablers": [
+        [
+          709,
+          618,
+          851,
+          652
+        ]
+      ],
+      "enabler_text": "Clicking Scheduled times enables it."
+    },
+    {
+      "key": "cw-e065383e7f2af56d",
+      "group": "disabled",
+      "pair": false,
+      "platform": "Android",
+      "app": "Google Maps",
+      "app_id": "app_015",
+      "width": 1080,
+      "height": 2400,
+      "image": "assets/samples/cw-e065383e7f2af56d.webp",
+      "instructions": [
+        {
+          "id": "cw-e065383e7f2af56d",
+          "label": "Disabled",
+          "instruction": "Open the default media app chooser for navigation.",
+          "reason": "Default media app stays disabled while Show media playback controls is off, and turning that switch on first opens a dialog to choose a media app.",
+          "target": [
+            0,
+            1575,
+            1080,
+            1719
+          ]
+        }
+      ],
+      "enablers": []
+    },
+    {
+      "key": "cw-16829a0ddb8ff633",
+      "group": "disabled",
+      "pair": false,
+      "platform": "Ubuntu",
+      "app": "GNOME Videos",
+      "app_id": "app_048",
+      "width": 1920,
+      "height": 1080,
+      "image": "assets/samples/cw-16829a0ddb8ff633.webp",
+      "instructions": [
+        {
+          "id": "cw-16829a0ddb8ff633",
+          "label": "Disabled",
+          "instruction": "Click Add in the Add Web Video dialog to add the stream to the library.",
+          "reason": "Add stays disabled until a web address is entered, which only the user can provide, so no click on the screen enables it.",
+          "target": [
+            1125,
+            496,
+            1203,
+            542
+          ]
+        }
+      ],
+      "enablers": []
+    },
+    {
+      "key": "cw-66204ab955c0622b",
+      "group": "disabled",
+      "pair": false,
+      "platform": "Ubuntu",
+      "app": "Scribus",
+      "app_id": "app_074",
+      "width": 1920,
+      "height": 1080,
+      "image": "assets/samples/cw-66204ab955c0622b.webp",
+      "instructions": [
+        {
+          "id": "cw-66204ab955c0622b",
+          "label": "Disabled",
+          "instruction": "Check the spelling of the text.",
+          "reason": "The spelling check is disabled because there is nothing for it to act on in the current state.",
+          "target": [
+            444,
+            157,
+            723,
+            180
+          ]
+        }
+      ],
+      "enablers": []
+    },
+    {
+      "key": "cw-243c37b1a4473bec",
+      "group": "disabled",
+      "pair": false,
+      "platform": "Android",
+      "app": "SMS Messenger",
+      "app_id": "app_023",
+      "width": 1080,
+      "height": 2400,
+      "image": "assets/samples/cw-243c37b1a4473bec.webp",
+      "instructions": [
+        {
+          "id": "cw-243c37b1a4473bec",
+          "label": "Disabled",
+          "instruction": "Confirm setting the default SMS app.",
+          "reason": "Set as default stays disabled until a different app (SMS Messenger) is selected in the list above it.",
+          "target": [
+            690,
+            1482,
+            978,
+            1624
+          ]
+        }
+      ],
+      "enablers": [
+        [
+          70,
+          1303,
+          1010,
+          1471
+        ]
+      ],
+      "enabler_text": "Clicking the SMS Messenger row enables it."
+    },
+    {
+      "key": "cw-61087e51a3670dc9",
+      "group": "disabled",
+      "pair": false,
+      "platform": "Android",
+      "app": "Broccoli",
+      "app_id": "app_007",
+      "width": 1080,
+      "height": 2400,
+      "image": "assets/samples/cw-61087e51a3670dc9.webp",
+      "instructions": [
+        {
+          "id": "cw-61087e51a3670dc9",
+          "label": "Disabled",
+          "instruction": "Save the new category.",
+          "reason": "SAVE stays disabled until a category name is entered, which only the user can provide.",
+          "target": [
+            790,
+            1310,
+            978,
+            1475
+          ]
+        }
+      ],
+      "enablers": []
+    },
+    {
+      "key": "cw-8e8070b00dfec250",
+      "group": "disabled",
+      "pair": false,
+      "platform": "Ubuntu",
+      "app": "Grisbi",
+      "app_id": "app_093",
+      "width": 1920,
+      "height": 1080,
+      "image": "assets/samples/cw-8e8070b00dfec250.webp",
+      "instructions": [
+        {
+          "id": "cw-8e8070b00dfec250",
+          "label": "Disabled",
+          "instruction": "Choose Search in the Edit menu.",
+          "reason": "Search is disabled because there is nothing for it to act on in the current state.",
+          "target": [
+            110,
+            242,
+            540,
+            267
+          ]
+        }
+      ],
+      "enablers": []
+    },
+    {
+      "key": "cw-c5bbfeb0111e4b8b",
+      "group": "disabled",
+      "pair": false,
+      "platform": "Ubuntu",
+      "app": "Mousepad",
+      "app_id": "app_090",
+      "width": 1920,
+      "height": 1080,
+      "image": "assets/samples/cw-c5bbfeb0111e4b8b.webp",
+      "instructions": [
+        {
+          "id": "cw-c5bbfeb0111e4b8b",
+          "label": "Disabled",
+          "instruction": "Choose Undo in the Edit menu.",
+          "reason": "Undo is disabled because there is nothing to undo in the current state.",
+          "target": [
+            110,
+            89,
+            451,
+            114
+          ]
+        }
+      ],
+      "enablers": []
+    },
+    {
+      "key": "cw-33eb2e7f40f041b6",
+      "group": "disabled",
+      "pair": false,
+      "platform": "Ubuntu",
+      "app": "draw.io Desktop",
+      "app_id": "app_034",
+      "width": 1920,
+      "height": 1080,
+      "image": "assets/samples/cw-33eb2e7f40f041b6.webp",
+      "instructions": [
+        {
+          "id": "cw-33eb2e7f40f041b6",
+          "label": "Disabled",
+          "instruction": "Click the Add Property button.",
+          "reason": "Add Property stays disabled until a property name is entered, which only the user can provide.",
+          "target": [
+            1115,
+            414,
+            1222,
+            444
+          ]
+        }
+      ],
+      "enablers": []
+    }
+  ]
+}
